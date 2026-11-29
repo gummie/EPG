@@ -61,345 +61,6 @@
  <channel id="SynSportViaplay.is">
   <display-name lang="is">Sýn Sport Viaplay</display-name>
  </channel>
- <programme start="20261128070000 +0000" stop="20261128100000 +0000" channel="RUV.is">
-  <title lang="is">KrakkaRÚV</title>
-  <desc lang="is">http://dagskra.ruv.is/nanar/34361/</desc>
-  <episode-num system="onscreen">172/200</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128070100 +0000" stop="20261128070420 +0000" channel="RUV.is">
-  <title lang="is">Bursti</title>
-  <sub-title lang="is">Leikir við kjánaprikin</sub-title>
-  <desc lang="is">Bursti er forvitinn og þrjóskur broddgöltur sem býr þar sem litlir hlutir eru stórir.</desc>
-  <episode-num system="onscreen">24/49</episode-num>
- </programme>
- <programme start="20261128070400 +0000" stop="20261128070935 +0000" channel="RUV.is">
-  <title lang="is">Fílsi og vélarnar II - Þyrla</title>
-  <sub-title lang="is">Fantus og maskinerne</sub-title>
-  <episode-num system="onscreen">1/6</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128070400 +0000" stop="20261128070935 +0000" channel="RUV.is">
-  <title lang="is">Fílsi og vélarnar II</title>
-  <sub-title lang="is">Fantus og maskinerne</sub-title>
-  <desc lang="is">Fjólublái fíllinn Fílsi lærir ýmislegt um allskonar mismunandi vélar.
-http://dagskra.ruv.is/nanar/35275/</desc>
-  <episode-num system="onscreen">1/6</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128071000 +0000" stop="20261128071705 +0000" channel="RUV.is">
-  <title lang="is">Lundaklettur</title>
-  <sub-title lang="is">Puffin Rock</sub-title>
-  <desc lang="is">Litlu lundasystkinin Úna og Bubbi búa á eyjunni Lundakletti. Þau lenda sífellt í nýjum ævintýrum með vinum sínum.</desc>
-  <episode-num system="onscreen">27/39</episode-num>
- </programme>
- <programme start="20261128071700 +0000" stop="20261128072405 +0000" channel="RUV.is">
-  <title lang="is">Litla Ló</title>
-  <sub-title lang="is">Nashyrningsbjallan</sub-title>
-  <desc lang="is">Litla Ló býr með Kisu, bróður sínum Húgó, foreldrum sínum - og líka álfinum Búa sem býr í holu í veggnum. Búi er algjör töframaður og á hverjum degi býður hann Litlu Ló og Kisu í nýtt ævintýri úti í náttúrunni.</desc>
-  <episode-num system="onscreen">18/26</episode-num>
- </programme>
- <programme start="20261128071700 +0000" stop="20261128072405 +0000" channel="RUV.is">
-  <title lang="is">Litla Ló - Nashyrningsbjallan</title>
-  <sub-title lang="is">Nashyrningsbjallan</sub-title>
- </programme>
- <programme start="20261128072400 +0000" stop="20261128072900 +0000" channel="RUV.is">
-  <title lang="is">Molang VI</title>
-  <sub-title lang="is">Molang</sub-title>
-  <desc lang="is">Krúttlegir og vinalegir þættir fyrir þau allra yngstu. Molang er búttaður lítill „kanínugrís“. Hún er sérvitur, glaðvær og áhugasöm. Besti vinur hennar er litli hænuunginn Piu Piu. Molang er kóresk teiknimyndapersóna og afskaplega vinsæl í heimalandinu.</desc>
-  <episode-num system="onscreen">52/52</episode-num>
- </programme>
- <programme start="20261128072900 +0000" stop="20261128074010 +0000" channel="RUV.is">
-  <title lang="is">Elli og Lóa að vetri til</title>
-  <sub-title lang="is">Vetrarskrímslið</sub-title>
-  <desc lang="is">Íkorni og bjarnarhúnn eru alin upp sem systkini í tignarlegu kastaníutré. Þau leika sér og alast upp í náttúrunni þar sem þau uppgötva hin ýmsu ævintýri að vetri til.
-http://dagskra.ruv.is/nanar/36596/</desc>
-  <episode-num system="onscreen">1/7</episode-num>
- </programme>
- <programme start="20261128074000 +0000" stop="20261128074342 +0000" channel="RUV.is">
-  <title lang="is">Hundurinn Ibbi</title>
-  <desc lang="is">Ibbi er sjálfsöruggur, forvitinn og hefur ótrúlegan áhuga flest öllu því sem fyrirfinnst í daglegu lífi. Hann er mjög hjálpsamur og hleypur iðulega undir bagga með öllum þeim sem þurfa á aðstoð að halda.</desc>
-  <episode-num system="onscreen">26/26</episode-num>
- </programme>
- <programme start="20261128074400 +0000" stop="20261128075522 +0000" channel="RUV.is">
-  <title lang="is">Jójó &amp; amma</title>
-  <sub-title lang="is">Nú er komið haust</sub-title>
-  <desc lang="is">Jojo er alveg að verða fimm ára. Hún er svo heppin að búa í nágrenni við ömmu sína. Saman bralla þær ýmislegt.</desc>
-  <episode-num system="onscreen">23/44</episode-num>
- </programme>
- <programme start="20261128075500 +0000" stop="20261128080200 +0000" channel="RUV.is">
-  <title lang="is">Blæja III - Litla Blæja</title>
-  <sub-title lang="is">Bluey</sub-title>
- </programme>
- <programme start="20261128075500 +0000" stop="20261128080200 +0000" channel="RUV.is">
-  <title lang="is">Blæja III</title>
-  <sub-title lang="is">Bluey</sub-title>
-  <desc lang="is">Þriðja þáttaröðin um hina vinsælu Blæju og Hælbein fjölskylduna. Daglegt líf fjölskyldunnar gengur sinn vanagang, en hins vegar er enginn dagur eins þegar Blæja og Bára eiga í hlut.</desc>
-  <episode-num system="onscreen">6/25</episode-num>
- </programme>
- <programme start="20261128080200 +0000" stop="20261128080502 +0000" channel="RUV.is">
-  <title lang="is">Ofurdýr í náttúrunni</title>
-  <sub-title lang="is">Laufsauðfé - 100% græn orka</sub-title>
-  <desc lang="is">Ofurkraftar náttúrunnar lifna við! Sprenghlægileg og fróðleg þáttaröð fyrir krakka sem sýnir undur dýranna og hvers vegna við ættum að vernda heiminn þeirra.</desc>
-  <episode-num system="onscreen">26/30</episode-num>
- </programme>
- <programme start="20261128080500 +0000" stop="20261128081305 +0000" channel="RUV.is">
-  <title lang="is">Sögur snjómannsins</title>
-  <desc lang="is">Huggulegir þættir þar sem snjómaðurinn les úr sínum uppáhaldsbókum fyrir litlu mýsnar í bókabúðinni.</desc>
-  <episode-num system="onscreen">45/50</episode-num>
- </programme>
- <programme start="20261128081300 +0000" stop="20261128083606 +0000" channel="RUV.is">
-  <title lang="is">Dóta Læknir</title>
-  <sub-title lang="is">Stormurinn mikli</sub-title>
-  <desc lang="is">Líflegir barnaþættir um stúlku sem getur læknað leikföng með hjálp frá uppstoppuðum vinum sínum sem öðlast líf í gegnum töfra hlustunarpípu hennar.</desc>
-  <episode-num system="onscreen">4/15</episode-num>
- </programme>
- <programme start="20261128083600 +0000" stop="20261128084740 +0000" channel="RUV.is">
-  <title lang="is">Töfratú - Óvæntir gestir</title>
-  <sub-title lang="is">Óvæntir gestir</sub-title>
-  <episode-num system="onscreen">3/11</episode-num>
- </programme>
- <programme start="20261128083600 +0000" stop="20261128084740 +0000" channel="RUV.is">
-  <title lang="is">Töfratú</title>
-  <sub-title lang="is">Óvæntir gestir</sub-title>
-  <desc lang="is">Töfratú er fantasíuland dásamlegra álfa og hafmeyja þar sem raunveruleg viðfangsefni á borð við systkinaerjur, sanngirni og sjálfstraust eru könnuð nánar.</desc>
-  <episode-num system="onscreen">22/52</episode-num>
- </programme>
- <programme start="20261128084800 +0000" stop="20261128085930 +0000" channel="RUV.is">
-  <title lang="is">Strumparnir II</title>
-  <sub-title lang="is">Laufey er lasin</sub-title>
-  <desc lang="is">Þættir um óteljandi ævintýri Strumpanna og Kjartans galdrakarls sem fara hér á kostum í Strumpabæ.
-http://dagskra.ruv.is/nanar/33817/</desc>
-  <episode-num system="onscreen">46/52</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128090000 +0000" stop="20261128090508 +0000" channel="RUV.is">
-  <title lang="is">Rán - Rún</title>
-  <sub-title lang="is">Tish Tash</sub-title>
-  <desc lang="is">Rán er ung og hress stelpa sem styttir sér stundir með ímynduðu vinkonu sinni. En hún Rún virðist raunverulegri en flestir.
-http://dagskra.ruv.is/nanar/35934/</desc>
-  <episode-num system="onscreen">24/52</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128090500 +0000" stop="20261128091604 +0000" channel="RUV.is">
-  <title lang="is">Skrímslasjúkir snillingar</title>
-  <sub-title lang="is">Hrekkjavaka</sub-title>
-  <desc lang="is">Þegar afi ykkar er búin að þjálfa ykkur sem skrímslaveiðimenn, þá er ekkert annað í stöðunni en að veiða öll skrímslin! Það er þó eitt vandamál, krakkarnir elska skrímslin og vilja helst bara bjarga þeim. Það geta þau gert á meðan afi blundar, eða hvað?
-http://dagskra.ruv.is/nanar/35851/</desc>
-  <episode-num system="onscreen">14/52</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128090500 +0000" stop="20261128091604 +0000" channel="RUV.is">
-  <title lang="is">Skrímslasjúkir snillingar - Hrekkjavaka</title>
-  <sub-title lang="is">Hrekkjavaka</sub-title>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128091600 +0000" stop="20261128092713 +0000" channel="RUV.is">
-  <title lang="is">Dvergurinn Hár</title>
-  <sub-title lang="is">16. Dýpið</sub-title>
-  <desc lang="is">Drekar, jötnar og norræn goðafræði – hvað gæti mögulega farið úrskeiðis? Komdu með þegar dvergurinn Hár og vinir hans leggja af stað í hættulegan leiðangur um heimana níu til þess að finna stolnu hálsfesti Freyju!</desc>
-  <episode-num system="onscreen">16/26</episode-num>
- </programme>
- <programme start="20261128092700 +0000" stop="20261128093400 +0000" channel="RUV.is">
-  <title lang="is">Fjölskyldufár</title>
-  <sub-title lang="is">Límið</sub-title>
-  <desc lang="is">Gamansamir þættir um strútapabbann Edda og áttburana hans. Eddi strútapabbi er fullkomnunarsinni og reynir að gera allt sem í hans valdi stendur til að vernda áttburana sína. Hann á fullt í fangi með það, enda eru ævintýrin hjá stórri fjölskyldu mörg og ímyndunaraflið mikið.
-Lím og stjórnlausir krakkar eru ekki góð hugmynd! Eddi strútapabbi kemst að því í þessum þætti!
-http://dagskra.ruv.is/nanar/35919/</desc>
-  <episode-num system="onscreen">14/52</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128093400 +0000" stop="20261128093730 +0000" channel="RUV.is">
-  <title lang="is">Eldhugar</title>
-  <sub-title lang="is">Brazen</sub-title>
-  <desc lang="is">Stuttir þættir þar sem við kynnumst merkiskonum mannkynssögunnar. Sumar eru frægar, aðrar eru óþekktar en allar eru þær töffarar og eldhugar.</desc>
-  <episode-num system="onscreen">13/30</episode-num>
- </programme>
- <programme start="20261128093800 +0000" stop="20261128095920 +0000" channel="RUV.is">
-  <title lang="is">Risaeðlu-Dana III</title>
-  <desc lang="is">Dana er 9 ára stelpa sem elskar risaeðlur. Líf hennar breytist til frambúðar þegar hún fær gefins handbók um risaeðlur, sem kennir henni ekki aðeins nýja hluti um dýrin, heldur gefur henni ofurkrafta sem gera henni kleift að sjá fyrir sér risaeðlur í raunveruleikanum.</desc>
-  <episode-num system="onscreen">12/13</episode-num>
- </programme>
- <programme start="20261128095900 +0000" stop="20261128100010 +0000" channel="RUV.is">
-  <title lang="is">Jasmín &amp; Jómbi - Tónverksmiðjan II</title>
-  <sub-title lang="is">Jasmine &amp; Jambo</sub-title>
-  <desc lang="is">Jasmín og Jómbi eru góðir vinir sem elska tónlist og njóta tónanna sem óma um Hljómbæ.</desc>
-  <episode-num system="onscreen">26/26</episode-num>
- </programme>
- <programme start="20261128100000 +0000" stop="20261128102910 +0000" channel="RUV.is">
-  <title lang="is">Ævar vísindamaður III</title>
-  <sub-title lang="is">Hávísindalegt flöskuskeyti</sub-title>
-  <desc lang="is">Þáttaröð frá 2015 úr smiðju Ævars vísindamanns. Í þessari þáttaröð leggur Ævar allt undir. Laufblásara-knúin svifbretti, segulskór og skordýrahamborgari eru bara nokkrar af þeim æsispennandi tilraunum sem koma fyrir. Dagskrárgerð: Ævar Þór Benediktsson og Eggert Gunnarsson
-Í þessum þætti fjallar Ævar vísindamaður fjallar um tíma og forritun. Við hittum /sys/tur í HR, skoðum fyrsta forritarann, sjáum hvernig tölvuleikur verður til og fáum Verkís til að búa til fyrir okkur flöskuskeyti sem hægt er að fylgjast með á netinu!
-http://dagskra.ruv.is/nanar/21245/</desc>
-  <episode-num system="onscreen">8/9</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128100000 +0000" stop="20261128102910 +0000" channel="RUV.is">
-  <title lang="is">Ævar vísindamaður III - Hávísindalegt flöskuskeyti</title>
-  <sub-title lang="is">Hávísindalegt flöskuskeyti</sub-title>
-  <episode-num system="onscreen">8/9</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261128103000 +0000" stop="20261128113530 +0000" channel="RUV.is">
-  <title lang="is">Vikan með Gísla Marteini</title>
-  <sub-title lang="is">27. nóvember 2026</sub-title>
-  <desc lang="is">Gísli Marteinn tekur á móti góðum gestum á föstudagskvöldum í vetur og fer með þeim yfir helstu atburði vikunnar í stjórnmálum, menningu og mannlífi. Persónur og leikendur koma í spjall og brakandi fersk tónlistaratriði koma landsmönnum í helgarstemninguna. Stjórn útsendingar: Ragnar Eyþórsson.
-Gestir þáttarins eru Kristín Ómarsdóttir, Hjörleifur Hjartarson og Saga Garðarsdóttir.
-Bubbi Morthens flutti Kveðju í upphafi þáttar. 
-Róshildur og Lúpína fluttu jólalagið Þú töfrar jólin.
-Halldóra Hálfdánardóttir var með Sögu til næsta bæjar.
-Vitringarnir 3 frumfluttu jólasmellinn Pakkaðu mér inn ásamt Agli Ólafs!</desc>
-  <episode-num system="onscreen">10/29</episode-num>
- </programme>
- <programme start="20261128113500 +0000" stop="20261128121500 +0000" channel="RUV.is">
-  <title lang="is">Svona er lífið</title>
-  <sub-title lang="is">Andrés James Andrésson</sub-title>
-  <desc lang="is">Viðtalsþáttur þar sem Viktoría Hermannsdóttir spjallar við áhugavert fólk á einlægum nótum og fær að heyra alls konar sögur. Dagskrárgerð: Fannar Scheving Edwardsson og Viktoría Hermannsdóttir.
-Innanhúshönnuðurinn og fyrrum flugþjónninn Andrés James Andrésson vatt kvæði sínu í kross fyrir tveimur árum og gerðist útfararstjóri. Hann segist fyrst hafa byrjað að lifa lífinu lifandi eftir að hann fór að vinna í kringum dauðann alla daga. Við kynnumst áhugaverðri sögu og lífssýn Andrésar James í þættinum.</desc>
-  <episode-num system="onscreen">5/20</episode-num>
- </programme>
- <programme start="20261128121500 +0000" stop="20261128123019 +0000" channel="RUV.is">
-  <title lang="is">Smáborgarasýn Frímanns</title>
-  <desc lang="is">Heimsborgarinn Frímann Gunnarsson ferðast á húsbíl í kringum landið og rýnir af sinni alkunnu snilld í þjóðarsál Íslands, utan höfuborgarsvæðisins. Eftir að hafa gert borgarmenningunni góð skil er komið að landsbyggðinni. Frímann hefur engar væntingar en mun koma með menninguna með sér í farteskinu og leitast við að uppfræða þjóðina og kynna í leiðinni glænýja barnabók sem hann var að ljúka við, Lárus og þankatröllin. Dagskrárgerð: Ragnar Hansson og Gunnar Hansson. Framleiðsla: Ananas ehf.
-http://dagskra.ruv.is/nanar/30328/</desc>
-  <episode-num system="onscreen">5/6</episode-num>
-  <category lang="is">Menning</category>
- </programme>
- <programme start="20261128123000 +0000" stop="20261128125724 +0000" channel="RUV.is">
-  <title lang="is">Landinn</title>
-  <sub-title lang="is">Landinn 22. nóvember 2026</sub-title>
-  <desc lang="is">Þáttur um mannlífið í landinu. Landinn leitar uppi skemmtilegt fólk í bæjum og sveitum og skoðar áhugaverða staði landshorna á milli. Ritstjóri er Gísli Einarsson. Aðrir umsjónarmenn: Edda Sif Pálsdóttir, Hafsteinn Vilhelmsson, Þórdís Claessen og Amanda Guðrún Bjarnadóttir. Dagskrárgerð: Jóhannes Jónsson, Björgvin Kolbeinsson, Benedikt Nikulás Anes Ketilsson, Adelina Antal og Hjalti Stefánsson.
-Í Landanum í kvöld heimsækjum við eina abalónu- eða sæeyrnaeldi landsins sem er í Grindavík, við skoðum fornleifar á Þingvöllum, við búum til skartgripi úr gamalli mynt og förum í veiðihundapróf á Auðkúluheiði.</desc>
-  <episode-num system="onscreen">9/29</episode-num>
- </programme>
- <programme start="20261128130000 +0000" stop="20261128132739 +0000" channel="RUV.is">
-  <title lang="is">Fréttir (með táknmálstúlkun)</title>
-  <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
-18 ára skipverji var síðastur í þyrluna
-http://dagskra.ruv.is/nanar/31575/</desc>
-  <episode-num system="onscreen">237/377</episode-num>
-  <category lang="is">Fréttaefni</category>
- </programme>
- <programme start="20261128133000 +0000" stop="20261128142226 +0000" channel="RUV.is">
-  <title lang="is">Riða</title>
-  <desc lang="is">Íslensk heimildarmynd frá 2024 um sögu riðuveiki í sauðfé á Íslandi. Fjallað er um hvernig riða barst hingað til lands seint á nítjándu öld, baráttuna við sjúkdóminn og leitina að verndandi geni gegn honum. Leikstjórn: Guðbergur Davíðsson og Konráð Gylfason. Framleiðsla: Ljósop.</desc>
- </programme>
- <programme start="20261128142500 +0000" stop="20261128145919 +0000" channel="RUV.is">
-  <title lang="is">Edda - engum lík</title>
-  <desc lang="is">Létt og skemmtileg þáttaröð í fjórum hlutum þar sem við hlæjum okkur í gegnum farsælan feril grínistans og leikkonunnar Eddu Björgvinsdóttur. Umsjón: Helga Arnardóttir. Dagskrárgerð: Björn Emilsson.
-http://dagskra.ruv.is/nanar/20377/</desc>
-  <episode-num system="onscreen">3/4</episode-num>
-  <category lang="is">Heimildarþættir</category>
- </programme>
- <programme start="20261128150000 +0000" stop="20261128152858 +0000" channel="RUV.is">
-  <title lang="is">Matur með Kiru</title>
-  <sub-title lang="is">Mat med Kira</sub-title>
-  <desc lang="is">Matreiðsluþættir með finnsku matreiðslukonunni Kiru sem töfrar fram ólíka rétti frá San Francisco.
-http://dagskra.ruv.is/nanar/22153/</desc>
-  <episode-num system="onscreen">4/8</episode-num>
-  <category lang="is">Skemmtun</category>
- </programme>
- <programme start="20261128153000 +0000" stop="20261128155858 +0000" channel="RUV.is">
-  <title lang="is">Hálft herbergi og eldhús</title>
-  <sub-title lang="is">1/2 rum och kök</sub-title>
-  <desc lang="is">Sænski grínistinn Keyyo og þríburarnir sjá tækifæri í litlum rýmum og breyta þeim í snjöll og notaleg heimili.
-http://dagskra.ruv.is/nanar/30816/</desc>
-  <episode-num system="onscreen">1/6</episode-num>
-  <category lang="is">Fræðsla</category>
- </programme>
- <programme start="20261128160500 +0000" stop="20261128175000 +0000" channel="RUV.is">
-  <title lang="is">Svíþjóð - Ísland</title>
-  <sub-title lang="is">Landsleikir kvenna í handbolta</sub-title>
-  <desc lang="is">Beinar útsendingar frá landsleikjum í handbolta.
-Landsleikur Svíþjóðar og Íslands í handbolta. Leikurinn er liður í undirbúningi kvennalandsliðsins fyrir EM kvenna í handbolta.</desc>
-  <episode-num system="onscreen">2/2</episode-num>
- </programme>
- <programme start="20261128175000 +0000" stop="20261128180512 +0000" channel="RUV.is">
-  <title lang="is">Örlæti</title>
-  <sub-title lang="is">Þrætuspotti - Skipholtsfjall</sub-title>
-  <desc lang="is">Fróðlegir skemmtiþættir þar sem Sigtryggur Baldursson fjallar um örnefni á Íslandi frá ýmsum sjónarhornum. Dagskrárgerð: Guðlaugur Maggi Einarsson.
-http://dagskra.ruv.is/nanar/30619/</desc>
-  <episode-num system="onscreen">6/8</episode-num>
-  <category lang="is">Skemmtun</category>
- </programme>
- <programme start="20261128175000 +0000" stop="20261128180512 +0000" channel="RUV.is">
-  <title lang="is">Örlæti - Þrætuspotti - Skipholtsfjall</title>
-  <sub-title lang="is">Þrætuspotti - Skipholtsfjall</sub-title>
-  <category lang="is">Skemmtun</category>
- </programme>
- <programme start="20261128180500 +0000" stop="20261128181744 +0000" channel="RUV.is">
-  <title lang="is">Poppkorn - sagan á bak við myndbandið</title>
-  <sub-title lang="is">Risaeðlan - Hope</sub-title>
-  <desc lang="is">Stuttir þættir þar sem rýnt er í gömul íslensk tónlistarmyndbönd og sagan á bak við þau skoðuð. Dagskrárgerð: Gunnlaugur Jónsson.
-http://dagskra.ruv.is/nanar/29121/</desc>
-  <episode-num system="onscreen">6/8</episode-num>
-  <category lang="is">Skemmtun</category>
- </programme>
- <programme start="20261128180500 +0000" stop="20261128181744 +0000" channel="RUV.is">
-  <title lang="is">Poppkorn - sagan á bak við myndbandið - Risaeðlan - Hope</title>
-  <sub-title lang="is">Risaeðlan - Hope</sub-title>
-  <category lang="is">Skemmtun</category>
- </programme>
- <programme start="20261128183000 +0000" stop="20261128185153 +0000" channel="RUV.is">
-  <title lang="is">Krautz á Seltjarnarnesi</title>
-  <sub-title lang="is">Til fundar við innfædda</sub-title>
-  <desc lang="is">Íslensk leikin þáttaröð um Þjóðverjann Karl Krautz sem gegnir því mikilvæga starfi að ferðast um heiminn og búa til sjónvarpsefni fyrir þýska ríkið. Hann neyðist til að eyða sumrinu á Íslandi ásamt aðstoðarmanni sínum, Heinrich, og framleiða menningarþætti um smáþorpið Seltjarnarnes. Leikstjórn og framleiðsla: Árni Þór Guðjónsson, Jónsi Hannesson og Killian Briansson.
-Karl kynnist hinum ýmsu íbúum Seltjarnarness.</desc>
-  <episode-num system="onscreen">2/3</episode-num>
- </programme>
- <programme start="20261128185200 +0000" stop="20261128185520 +0000" channel="RUV.is">
-  <title lang="is">Lottó</title>
-  <desc lang="is">Lottó-útdráttur vikunnar.</desc>
-  <episode-num system="onscreen">48/52</episode-num>
- </programme>
- <programme start="20261128190000 +0000" stop="20261128192000 +0000" channel="RUV.is">
-  <title lang="is">Fréttir</title>
-  <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
-http://dagskra.ruv.is/nanar/30762/</desc>
-  <episode-num system="onscreen">95/377</episode-num>
-  <category lang="is">Fréttaefni</category>
- </programme>
- <programme start="20261128192500 +0000" stop="20261128193500 +0000" channel="RUV.is">
-  <title lang="is">Íþróttir</title>
-  <desc lang="is">Helstu íþróttafréttir dagsins af innlendum og erlendum vettvangi.
-http://dagskra.ruv.is/nanar/30657/</desc>
-  <episode-num system="onscreen">94/120</episode-num>
-  <category lang="is">Íþróttir</category>
- </programme>
- <programme start="20261128193500 +0000" stop="20261128194000 +0000" channel="RUV.is">
-  <title lang="is">Veður</title>
-  <desc lang="is">Veðurfréttir.
-http://dagskra.ruv.is/nanar/30766/</desc>
-  <episode-num system="onscreen">320/367</episode-num>
-  <category lang="is">Fréttaefni</category>
- </programme>
- <programme start="20261128194500 +0000" stop="20261128203137 +0000" channel="RUV.is">
-  <title lang="is">Landsleikarnir</title>
-  <sub-title lang="is">Keflavík - Reykjavík vestur</sub-title>
-  <desc lang="is">Spennandi spurningaþáttur þar sem Guðmundur Pálsson og Sigrún Ósk Kristjánsdóttir halda um stjórnartaumana. Fulltrúar bæjarfélaga um allt land spreyta sig á spurningum, glíma við heilabrot og leysa ýmsar þrautir. Hvaða lið stendur uppi sem landsmeistari? Stjórn útsendingar: Sturla Skúlason.
-Keflavík mætir Reykjavík vestur. Keppendur frá Reykjavík vestur eru Guðmundur Felixson, Laufey Haraldsdóttir og Þórdís Björk Þorfinnsdóttir.  Keppendur frá Keflavík eru Sólborg Guðbrandsdóttir, Rúnar Ingi Hannah og Baldur Þórir Guðmundsson.</desc>
-  <episode-num system="onscreen">10/15</episode-num>
- </programme>
- <programme start="20261128203500 +0000" stop="20261128220558 +0000" channel="RUV.is">
-  <title lang="is">Sune fer til Grikklands</title>
-  <sub-title lang="is">Sune i Grekland</sub-title>
-  <desc lang="is">Sænsk gamanmynd fyrir fjölskylduna frá 2012. Andersson-fjölskyldan fer í sumarfrí til Grikklands og dvelur á hóteli þar sem allt er innifalið. Fríið reynist ekki eins afslappandi og þau höfðu séð fyrir sér. Leikstjóri: Hannes Holm. Aðalhlutverk: William Ringström, Morgan Alling og Anja Lundqvist.</desc>
- </programme>
- <programme start="20261128221000 +0000" stop="20261128233950 +0000" channel="RUV.is">
-  <title lang="is">Uglur</title>
-  <desc lang="is">Íslensk kvikmynd frá 2021 í leikstjórn Teits Magnússonar. Páll er ungur ekkill sem hefur undanfarin ár lokað sig frá samfélaginu. Einangrað líf hans tekur vendingum þegar Elísabet, ung kona, fær húsaskjól hjá honum eftir að hafa flúið úr ofbeldisaðstæðum. Aðalhlutverk: Rakel Ýr Stefánsdóttir, Hafþór Unnarsson og Bjartmar Einarsson. Myndin er ekki við hæfi barna yngri en 12 ára.</desc>
- </programme>
- <programme start="20261128234000 +0000" stop="20261129010924 +0000" channel="RUV.is">
-  <title lang="is">Vera</title>
-  <sub-title lang="is">Vera</sub-title>
-  <desc lang="is">Bresk sakamálamynd byggð á sögu eftir Ann Cleeves um Veru Stanhope rannsóknarlögreglukonu á Norðymbralandi. Með aðalhlutverk fara Brenda Blethyn, David Leon og Jon Morrison. Myndin er ekki við hæfi barna yngri en 12 ára.
-Vera rannsakar andlát gangandi vegfaranda eftir árekstur við bíl. Ökumaður bílsins flúði af vettvangi og allt bendir til þess að ekki hafi verið um slys að ræða. Leikstjóri: Claire Winyard. Myndin er ekki við hæfi barna yngri en 12 ára.</desc>
-  <episode-num system="onscreen">1/3</episode-num>
-  <rating>
-   <value>12</value>
-  </rating>
- </programme>
  <programme start="20261129070000 +0000" stop="20261129100000 +0000" channel="RUV.is">
   <title lang="is">KrakkaRÚV</title>
   <desc lang="is">http://dagskra.ruv.is/nanar/34361/</desc>
@@ -486,15 +147,15 @@ http://dagskra.ruv.is/nanar/36786/</desc>
   <episode-num system="onscreen">16/26</episode-num>
  </programme>
  <programme start="20261129084900 +0000" stop="20261129085618 +0000" channel="RUV.is">
-  <title lang="is">Karla og Regnbogaskólinn - Allir horfa á sjónvarp</title>
-  <sub-title lang="is">Allir horfa á sjónvarp</sub-title>
-  <episode-num system="onscreen">19/52</episode-num>
- </programme>
- <programme start="20261129084900 +0000" stop="20261129085618 +0000" channel="RUV.is">
   <title lang="is">Karla og Regnbogaskólinn</title>
   <sub-title lang="is">Allir horfa á sjónvarp</sub-title>
   <desc lang="is">Karla er 8 ára kjúklingur, sem hefur það að markmiði að halda öllum ánægðum, svo lengi sem það kemur ekki niður á lífi hennar. Hún elskar skólann sinn og alla vini sína. Hún leggur hart að sér til að þóknast öllum, en stundum ganga hlutirnir ekki alveg eins og áætlað var. Í þessum þáttum eru félagsleg samskipti og tilfinningar þeim tengd könnuð út frá heimi krakkanna. Hvað er rétt og hvað er rangt? Getur maður átt fleiri en einn besta vin?
 http://dagskra.ruv.is/nanar/35841/</desc>
+  <episode-num system="onscreen">19/52</episode-num>
+ </programme>
+ <programme start="20261129084900 +0000" stop="20261129085618 +0000" channel="RUV.is">
+  <title lang="is">Karla og Regnbogaskólinn - Allir horfa á sjónvarp</title>
+  <sub-title lang="is">Allir horfa á sjónvarp</sub-title>
   <episode-num system="onscreen">19/52</episode-num>
  </programme>
  <programme start="20261129085600 +0000" stop="20261129090644 +0000" channel="RUV.is">
@@ -521,7 +182,7 @@ http://dagskra.ruv.is/nanar/35841/</desc>
   <desc lang="is">Kraftaflan, stórkostlegasta kartöfluofurhetja heims, tekst á við Slæmu Ertuna á göngum matvörubúðarinnar.</desc>
   <episode-num system="onscreen">3/52</episode-num>
  </programme>
- <programme start="20261129094200 +0000" stop="20261129095900 +0000" channel="RUV.is">
+ <programme start="20261129094200 +0000" stop="20261129095823 +0000" channel="RUV.is">
   <title lang="is">Stundin okkar-Tökum á loft V</title>
   <sub-title lang="is">8. Fljúgum hátt</sub-title>
   <desc lang="is">Elsti sjónvarpsþáttur landsins snýr aftur með ný ævintýri! 
@@ -546,7 +207,7 @@ Keflavík mætir Reykjavík vestur. Keppendur frá Reykjavík vestur eru Guðmun
   <desc lang="is">Þrettánda þáttaröð breska myndaflokksins Ljósmóðurinnar, sem er byggður á sannsögulegum heimildum um ljósmæður og skjólstæðinga þeirra í fátækrahverfi í austurborg London á sjöunda áratugnum. Meðal leikenda eru Vanessa Redgrave, Laura Main, Jenny Agutter og Stephen McGann.</desc>
   <episode-num system="onscreen">7/8</episode-num>
  </programme>
- <programme start="20261129130000 +0000" stop="20261129132000 +0000" channel="RUV.is">
+ <programme start="20261129130000 +0000" stop="20261129132129 +0000" channel="RUV.is">
   <title lang="is">Fréttir (með táknmálstúlkun)</title>
   <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 http://dagskra.ruv.is/nanar/31575/</desc>
@@ -568,17 +229,17 @@ Guðni Th. Jóhannesson sagnfræðiprófessor er gestur í Kilju vikunnar. Hann 
   <episode-num system="onscreen">9/25</episode-num>
  </programme>
  <programme start="20261129143500 +0000" stop="20261129144055 +0000" channel="RUV.is">
+  <title lang="is">Jólaminningar - Gestir og gjörningar - 1993</title>
+  <sub-title lang="is">Gestir og gjörningar - 1993</sub-title>
+  <category lang="is">Gullkistan</category>
+ </programme>
+ <programme start="20261129143500 +0000" stop="20261129144055 +0000" channel="RUV.is">
   <title lang="is">Jólaminningar</title>
   <sub-title lang="is">Gestir og gjörningar - 1993</sub-title>
   <desc lang="is">Jólaminningar úr safni RÚV.
 Eyjólfur Kristjánsson stjórnar beinni útsendingu frá Gauki á Stöng en Ketkrókur mætir á svæðið og vill fá að ræða við kokkinn.
 http://dagskra.ruv.is/nanar/34149/</desc>
   <episode-num system="onscreen">11/22</episode-num>
-  <category lang="is">Gullkistan</category>
- </programme>
- <programme start="20261129143500 +0000" stop="20261129144055 +0000" channel="RUV.is">
-  <title lang="is">Jólaminningar - Gestir og gjörningar - 1993</title>
-  <sub-title lang="is">Gestir og gjörningar - 1993</sub-title>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261129145000 +0000" stop="20261129152732 +0000" channel="RUV.is">
@@ -624,7 +285,7 @@ http://dagskra.ruv.is/nanar/35143/</desc>
   <episode-num system="onscreen">53/100</episode-num>
   <category lang="is">Börn</category>
  </programme>
- <programme start="20261129181100 +0000" stop="20261129182800 +0000" channel="RUV.is">
+ <programme start="20261129181100 +0000" stop="20261129182723 +0000" channel="RUV.is">
   <title lang="is">Stundin okkar-Tökum á loft V</title>
   <sub-title lang="is">8. Fljúgum hátt</sub-title>
   <desc lang="is">Elsti sjónvarpsþáttur landsins snýr aftur með ný ævintýri! 
@@ -675,7 +336,7 @@ http://dagskra.ruv.is/nanar/32122/</desc>
   <title lang="is">Fréttir</title>
   <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 http://dagskra.ruv.is/nanar/30762/</desc>
-  <episode-num system="onscreen">96/377</episode-num>
+  <episode-num system="onscreen">96/120</episode-num>
   <category lang="is">Fréttaefni</category>
  </programme>
  <programme start="20261129192500 +0000" stop="20261129193500 +0000" channel="RUV.is">
@@ -692,7 +353,7 @@ http://dagskra.ruv.is/nanar/30766/</desc>
   <episode-num system="onscreen">321/367</episode-num>
   <category lang="is">Fréttaefni</category>
  </programme>
- <programme start="20261129194500 +0000" stop="20261129201400 +0000" channel="RUV.is">
+ <programme start="20261129194500 +0000" stop="20261129201418 +0000" channel="RUV.is">
   <title lang="is">Landinn</title>
   <desc lang="is">Þáttur um mannlífið í landinu. Landinn leitar uppi skemmtilegt fólk í bæjum og sveitum og skoðar áhugaverða staði landshorna á milli. Ritstjóri er Gísli Einarsson. Aðrir umsjónarmenn: Edda Sif Pálsdóttir, Hafsteinn Vilhelmsson, Þórdís Claessen og Amanda Guðrún Bjarnadóttir. Dagskrárgerð: Jóhannes Jónsson, Björgvin Kolbeinsson, Benedikt Nikulás Anes Ketilsson, Adelina Antal og Hjalti Stefánsson.</desc>
   <episode-num system="onscreen">10/29</episode-num>
@@ -725,7 +386,7 @@ Fyrir rúmum 60 árum kom Bára Magnúsdóttir heim frá Englandi full af innbl�
   <title lang="is">Fréttir (með táknmálstúlkun)</title>
   <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 http://dagskra.ruv.is/nanar/31575/</desc>
-  <episode-num system="onscreen">90/120</episode-num>
+  <episode-num system="onscreen">96/377</episode-num>
   <category lang="is">Fréttaefni</category>
  </programme>
  <programme start="20261130132000 +0000" stop="20261130132851 +0000" channel="RUV.is">
@@ -845,7 +506,7 @@ http://dagskra.ruv.is/nanar/31684/</desc>
   <desc lang="is">Helstu fréttir settar fram á einfaldan og aðgengilegan hátt. 
 Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.
 http://dagskra.ruv.is/nanar/32177/</desc>
-  <episode-num system="onscreen">139/162</episode-num>
+  <episode-num system="onscreen">148/162</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261130182500 +0000" stop="20261130185216 +0000" channel="RUV.is">
@@ -1037,17 +698,17 @@ http://dagskra.ruv.is/nanar/30766/</desc>
   <episode-num system="onscreen">2/6</episode-num>
  </programme>
  <programme start="20261202125000 +0000" stop="20261202125601 +0000" channel="RUV.is">
+  <title lang="is">Jólaminningar - Milli himins og jarðar 2001</title>
+  <sub-title lang="is">Milli himins og jarðar 2001</sub-title>
+  <category lang="is">Gullkistan</category>
+ </programme>
+ <programme start="20261202125000 +0000" stop="20261202125601 +0000" channel="RUV.is">
   <title lang="is">Jólaminningar</title>
   <sub-title lang="is">Milli himins og jarðar 2001</sub-title>
   <desc lang="is">Jólaminningar úr safni RÚV.
 Steinunn Ólína ræðir við Ingibjörgu Þorbergs um jólatónlist hennar. Ingibjörg syngur svo lagið sitt ástkæra Hin fyrstu jól.
 http://dagskra.ruv.is/nanar/34149/</desc>
   <episode-num system="onscreen">10/22</episode-num>
-  <category lang="is">Gullkistan</category>
- </programme>
- <programme start="20261202125000 +0000" stop="20261202125601 +0000" channel="RUV.is">
-  <title lang="is">Jólaminningar - Milli himins og jarðar 2001</title>
-  <sub-title lang="is">Milli himins og jarðar 2001</sub-title>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261202130000 +0000" stop="20261202132700 +0000" channel="RUV.is">
@@ -1110,16 +771,16 @@ http://dagskra.ruv.is/nanar/28764/</desc>
   <category lang="is">Skemmtun</category>
  </programme>
  <programme start="20261202162000 +0000" stop="20261202165821 +0000" channel="RUV.is">
-  <title lang="is">Manstu gamla daga? - Lögin sem lifa</title>
-  <sub-title lang="is">Lögin sem lifa</sub-title>
-  <category lang="is">Menning</category>
- </programme>
- <programme start="20261202162000 +0000" stop="20261202165821 +0000" channel="RUV.is">
   <title lang="is">Manstu gamla daga?</title>
   <sub-title lang="is">Lögin sem lifa</sub-title>
   <desc lang="is">Þáttaröð frá 1991 um sögu íslenskrar dægurtónlistar. Umsjón: Helgi Pétursson og Jónatan Garðarsson. Dagskrárgerð: Tage Ammendrup.
 http://dagskra.ruv.is/nanar/28071/</desc>
   <episode-num system="onscreen">14/16</episode-num>
+  <category lang="is">Menning</category>
+ </programme>
+ <programme start="20261202162000 +0000" stop="20261202165821 +0000" channel="RUV.is">
+  <title lang="is">Manstu gamla daga? - Lögin sem lifa</title>
+  <sub-title lang="is">Lögin sem lifa</sub-title>
   <category lang="is">Menning</category>
  </programme>
  <programme start="20261202170000 +0000" stop="20261202172706 +0000" channel="RUV.is">
@@ -1164,7 +825,7 @@ http://dagskra.ruv.is/nanar/35851/</desc>
   <desc lang="is">Helstu fréttir settar fram á einfaldan og aðgengilegan hátt. 
 Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.
 http://dagskra.ruv.is/nanar/32177/</desc>
-  <episode-num system="onscreen">140/162</episode-num>
+  <episode-num system="onscreen">150/162</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261202182500 +0000" stop="20261202184849 +0000" channel="RUV.is">
@@ -1270,17 +931,17 @@ http://dagskra.ruv.is/nanar/34149/</desc>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261203142000 +0000" stop="20261203151406 +0000" channel="RUV.is">
-  <title lang="is">Kappsmál - Jólaþáttur</title>
-  <sub-title lang="is">Jólaþáttur</sub-title>
-  <category lang="is">Skemmtun</category>
- </programme>
- <programme start="20261203142000 +0000" stop="20261203151406 +0000" channel="RUV.is">
   <title lang="is">Kappsmál</title>
   <sub-title lang="is">Jólaþáttur</sub-title>
   <desc lang="is">Skemmtiþáttur frá 2019 um íslenska tungu í umsjón Bjargar Magnúsdóttur og Braga Valdimars Skúlasonar þar sem þátttakendur etja kappi í fjölbreyttum leikjum og þrautum, meðal annars í taugatrekkjandi stöfunarkeppni og í sérhannaðri útgáfu af hengimanni. Framleiðsla: Skot í samstarfi við RÚV.
 Keppendur í þessum þætti eru Sævar Sigurgeirsson, Davíð Þór Jónsson, Bríet Ísis Elfar og Aron Már Ólafsson.
 http://dagskra.ruv.is/nanar/24070/</desc>
   <episode-num system="onscreen">13/13</episode-num>
+  <category lang="is">Skemmtun</category>
+ </programme>
+ <programme start="20261203142000 +0000" stop="20261203151406 +0000" channel="RUV.is">
+  <title lang="is">Kappsmál - Jólaþáttur</title>
+  <sub-title lang="is">Jólaþáttur</sub-title>
   <category lang="is">Skemmtun</category>
  </programme>
  <programme start="20261203151500 +0000" stop="20261203154315 +0000" channel="RUV.is">
@@ -1331,16 +992,16 @@ http://dagskra.ruv.is/nanar/32177/</desc>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261203185000 +0000" stop="20261203185414 +0000" channel="RUV.is">
-  <title lang="is">Jólalag dagsins</title>
+  <title lang="is">Jólalag dagsins - Sniglabandið - Jólahjól</title>
   <sub-title lang="is">Sniglabandið - Jólahjól</sub-title>
-  <desc lang="is">Íslenskt tónlistarfólk flytur jólalög.
-http://dagskra.ruv.is/nanar/32621/</desc>
   <episode-num system="onscreen">1/20</episode-num>
   <category lang="is">Skemmtun</category>
  </programme>
  <programme start="20261203185000 +0000" stop="20261203185414 +0000" channel="RUV.is">
-  <title lang="is">Jólalag dagsins - Sniglabandið - Jólahjól</title>
+  <title lang="is">Jólalag dagsins</title>
   <sub-title lang="is">Sniglabandið - Jólahjól</sub-title>
+  <desc lang="is">Íslenskt tónlistarfólk flytur jólalög.
+http://dagskra.ruv.is/nanar/32621/</desc>
   <episode-num system="onscreen">1/20</episode-num>
   <category lang="is">Skemmtun</category>
  </programme>
@@ -1612,7 +1273,7 @@ Vera rannsakar andlát gangandi vegfaranda eftir árekstur við bíl. Ökumaður
   <title lang="is">Bursti</title>
   <sub-title lang="is">Ég þarf að fá plástur</sub-title>
   <desc lang="is">Bursti er forvitinn og þrjóskur broddgöltur sem býr þar sem litlir hlutir eru stórir.</desc>
-  <episode-num system="onscreen">24/49</episode-num>
+  <episode-num system="onscreen">25/49</episode-num>
  </programme>
  <programme start="20261205070400 +0000" stop="20261205071036 +0000" channel="RUV.is">
   <title lang="is">Fílsi og vélarnar II - Gulrótaupptökuvél</title>
@@ -1670,14 +1331,14 @@ http://dagskra.ruv.is/nanar/36596/</desc>
   <episode-num system="onscreen">24/44</episode-num>
  </programme>
  <programme start="20261205075500 +0000" stop="20261205080205 +0000" channel="RUV.is">
-  <title lang="is">Blæja III - Einhyrningur</title>
-  <sub-title lang="is">Bluey</sub-title>
- </programme>
- <programme start="20261205075500 +0000" stop="20261205080205 +0000" channel="RUV.is">
   <title lang="is">Blæja III</title>
   <sub-title lang="is">Bluey</sub-title>
   <desc lang="is">Þriðja þáttaröðin um hina vinsælu Blæju og Hælbein fjölskylduna. Daglegt líf fjölskyldunnar gengur sinn vanagang, en hins vegar er enginn dagur eins þegar Blæja og Bára eiga í hlut.</desc>
   <episode-num system="onscreen">7/25</episode-num>
+ </programme>
+ <programme start="20261205075500 +0000" stop="20261205080205 +0000" channel="RUV.is">
+  <title lang="is">Blæja III - Einhyrningur</title>
+  <sub-title lang="is">Bluey</sub-title>
  </programme>
  <programme start="20261205080200 +0000" stop="20261205080501 +0000" channel="RUV.is">
   <title lang="is">Ofurdýr í náttúrunni</title>
@@ -1697,15 +1358,15 @@ http://dagskra.ruv.is/nanar/36596/</desc>
   <episode-num system="onscreen">5/15</episode-num>
  </programme>
  <programme start="20261205083600 +0000" stop="20261205084740 +0000" channel="RUV.is">
-  <title lang="is">Töfratú - Hjálpaðu mér að hjálpa þér</title>
-  <sub-title lang="is">Hjálpaðu mér að hjálpa þér</sub-title>
-  <episode-num system="onscreen">4/11</episode-num>
- </programme>
- <programme start="20261205083600 +0000" stop="20261205084740 +0000" channel="RUV.is">
   <title lang="is">Töfratú</title>
   <sub-title lang="is">Hjálpaðu mér að hjálpa þér</sub-title>
   <desc lang="is">Töfratú er fantasíuland dásamlegra álfa og hafmeyja þar sem raunveruleg viðfangsefni á borð við systkinaerjur, sanngirni og sjálfstraust eru könnuð nánar.</desc>
   <episode-num system="onscreen">23/52</episode-num>
+ </programme>
+ <programme start="20261205083600 +0000" stop="20261205084740 +0000" channel="RUV.is">
+  <title lang="is">Töfratú - Hjálpaðu mér að hjálpa þér</title>
+  <sub-title lang="is">Hjálpaðu mér að hjálpa þér</sub-title>
+  <episode-num system="onscreen">4/11</episode-num>
  </programme>
  <programme start="20261205084800 +0000" stop="20261205085930 +0000" channel="RUV.is">
   <title lang="is">Strumparnir II</title>
@@ -1977,15 +1638,15 @@ http://dagskra.ruv.is/nanar/36786/</desc>
   <episode-num system="onscreen">17/26</episode-num>
  </programme>
  <programme start="20261206084900 +0000" stop="20261206085618 +0000" channel="RUV.is">
+  <title lang="is">Karla og Regnbogaskólinn - Karla er ekki góður vinur</title>
+  <sub-title lang="is">Karla er ekki góður vinur</sub-title>
+  <episode-num system="onscreen">20/52</episode-num>
+ </programme>
+ <programme start="20261206084900 +0000" stop="20261206085618 +0000" channel="RUV.is">
   <title lang="is">Karla og Regnbogaskólinn</title>
   <sub-title lang="is">Karla er ekki góður vinur</sub-title>
   <desc lang="is">Karla er 8 ára kjúklingur, sem hefur það að markmiði að halda öllum ánægðum, svo lengi sem það kemur ekki niður á lífi hennar. Hún elskar skólann sinn og alla vini sína. Hún leggur hart að sér til að þóknast öllum, en stundum ganga hlutirnir ekki alveg eins og áætlað var. Í þessum þáttum eru félagsleg samskipti og tilfinningar þeim tengd könnuð út frá heimi krakkanna. Hvað er rétt og hvað er rangt? Getur maður átt fleiri en einn besta vin?
 http://dagskra.ruv.is/nanar/35841/</desc>
-  <episode-num system="onscreen">20/52</episode-num>
- </programme>
- <programme start="20261206084900 +0000" stop="20261206085618 +0000" channel="RUV.is">
-  <title lang="is">Karla og Regnbogaskólinn - Karla er ekki góður vinur</title>
-  <sub-title lang="is">Karla er ekki góður vinur</sub-title>
   <episode-num system="onscreen">20/52</episode-num>
  </programme>
  <programme start="20261206085600 +0000" stop="20261206090651 +0000" channel="RUV.is">
@@ -2092,7 +1753,7 @@ http://dagskra.ruv.is/nanar/19288/</desc>
  <programme start="20261206173000 +0000" stop="20261206182000 +0000" channel="RUV.is">
   <title lang="is">KrakkaRÚV</title>
   <desc lang="is">http://dagskra.ruv.is/nanar/34361/</desc>
-  <episode-num system="onscreen">58/200</episode-num>
+  <episode-num system="onscreen">54/100</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261206173100 +0000" stop="20261206175611 +0000" channel="RUV.is">
@@ -2135,17 +1796,17 @@ Söngdrottningarnar Ragga Gísla og Birgitta Haukdal koma í spjall, meðmæli o
   <episode-num system="onscreen">10/25</episode-num>
  </programme>
  <programme start="20261206185000 +0000" stop="20261206185400 +0000" channel="RUV.is">
-  <title lang="is">Jólalag dagsins - Bestu stundirnar</title>
-  <sub-title lang="is">Bestu stundirnar</sub-title>
-  <episode-num system="onscreen">4/20</episode-num>
-  <category lang="is">Skemmtun</category>
- </programme>
- <programme start="20261206185000 +0000" stop="20261206185400 +0000" channel="RUV.is">
   <title lang="is">Jólalag dagsins</title>
   <sub-title lang="is">Bestu stundirnar</sub-title>
   <desc lang="is">Íslenskt tónlistarfólk flytur jólalög.
 Flytjendur: Kristjana Stefánsdóttir, Svavar Knútur og Ragnheiður Gröndal.
 http://dagskra.ruv.is/nanar/32621/</desc>
+  <episode-num system="onscreen">4/20</episode-num>
+  <category lang="is">Skemmtun</category>
+ </programme>
+ <programme start="20261206185000 +0000" stop="20261206185400 +0000" channel="RUV.is">
+  <title lang="is">Jólalag dagsins - Bestu stundirnar</title>
+  <sub-title lang="is">Bestu stundirnar</sub-title>
   <episode-num system="onscreen">4/20</episode-num>
   <category lang="is">Skemmtun</category>
  </programme>
@@ -2231,16 +1892,16 @@ http://dagskra.ruv.is/nanar/70344/</desc>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261207142000 +0000" stop="20261207145855 +0000" channel="RUV.is">
-  <title lang="is">Af fingrum fram IV - Heiða</title>
-  <sub-title lang="is">Heiða</sub-title>
-  <episode-num system="onscreen">3/17</episode-num>
-  <category lang="is">Menning</category>
- </programme>
- <programme start="20261207142000 +0000" stop="20261207145855 +0000" channel="RUV.is">
   <title lang="is">Af fingrum fram IV</title>
   <sub-title lang="is">Heiða</sub-title>
   <desc lang="is">Þáttaröð frá 2003-2004 þar sem Jón Ólafsson ræðir við þekkta tónlistarmenn. Dagskrárgerð: Jón Egill Bergþórsson.
 http://dagskra.ruv.is/nanar/61029/</desc>
+  <episode-num system="onscreen">3/17</episode-num>
+  <category lang="is">Menning</category>
+ </programme>
+ <programme start="20261207142000 +0000" stop="20261207145855 +0000" channel="RUV.is">
+  <title lang="is">Af fingrum fram IV - Heiða</title>
+  <sub-title lang="is">Heiða</sub-title>
   <episode-num system="onscreen">3/17</episode-num>
   <category lang="is">Menning</category>
  </programme>
@@ -2287,7 +1948,7 @@ Hannes Oddsson skipstjóri segir frá því hvernig það atvikaðist að hann h
   <desc lang="is">Helstu fréttir settar fram á einfaldan og aðgengilegan hátt. 
 Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.
 http://dagskra.ruv.is/nanar/32177/</desc>
-  <episode-num system="onscreen">152/162</episode-num>
+  <episode-num system="onscreen">142/162</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261207175000 +0000" stop="20261207175441 +0000" channel="RUV.is">
@@ -2389,11 +2050,6 @@ http://dagskra.ruv.is/nanar/30389/</desc>
   <episode-num system="onscreen">17/40</episode-num>
  </programme>
  <programme start="20261208142500 +0000" stop="20261208151546 +0000" channel="RUV.is">
-  <title lang="is">Gettu betur 2003 - MS-MH</title>
-  <sub-title lang="is">MS - MH</sub-title>
-  <category lang="is">Gullkistan</category>
- </programme>
- <programme start="20261208142500 +0000" stop="20261208151546 +0000" channel="RUV.is">
   <title lang="is">Gettu betur 2003</title>
   <sub-title lang="is">MS - MH</sub-title>
   <desc lang="is">Spurningakeppni framhaldsskólanna 2003. Spyrill er Logi Bergmann Eiðsson. Sveinn Guðmarsson er dómari og höfundur spurninga. Stigavörður er Svanhildur Hólm Valsdóttir. Dagskrárgerð: Andrés Indriðason.
@@ -2402,6 +2058,11 @@ Keppendur í liði Menntaskólans við Hamrahlíð: Anna Pála Sverrisdóttir, A
 Keppendur í liði Menntaskólans við Sund: Úlfur Einarsson, Hjördís Alda Hreiðarsdóttir og Ásbjörn Jónasson.
 http://dagskra.ruv.is/nanar/70344/</desc>
   <episode-num system="onscreen">6/7</episode-num>
+  <category lang="is">Gullkistan</category>
+ </programme>
+ <programme start="20261208142500 +0000" stop="20261208151546 +0000" channel="RUV.is">
+  <title lang="is">Gettu betur 2003 - MS-MH</title>
+  <sub-title lang="is">MS - MH</sub-title>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261208151500 +0000" stop="20261208155500 +0000" channel="RUV.is">
@@ -2499,7 +2160,7 @@ http://dagskra.ruv.is/nanar/29494/</desc>
   <desc lang="is">Helstu fréttir settar fram á einfaldan og aðgengilegan hátt. 
 Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.
 http://dagskra.ruv.is/nanar/32177/</desc>
-  <episode-num system="onscreen">153/162</episode-num>
+  <episode-num system="onscreen">143/162</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261208182000 +0000" stop="20261208184953 +0000" channel="RUV.is">
@@ -2604,16 +2265,16 @@ http://dagskra.ruv.is/nanar/70344/</desc>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261209151000 +0000" stop="20261209154925 +0000" channel="RUV.is">
+  <title lang="is">Manstu gamla daga? - Söngur og síld</title>
+  <sub-title lang="is">Söngur og síld</sub-title>
+  <category lang="is">Menning</category>
+ </programme>
+ <programme start="20261209151000 +0000" stop="20261209154925 +0000" channel="RUV.is">
   <title lang="is">Manstu gamla daga?</title>
   <sub-title lang="is">Söngur og síld</sub-title>
   <desc lang="is">Þáttaröð frá 1991 um sögu íslenskrar dægurtónlistar. Umsjón: Helgi Pétursson og Jónatan Garðarsson. Dagskrárgerð: Tage Ammendrup.
 http://dagskra.ruv.is/nanar/28071/</desc>
   <episode-num system="onscreen">15/16</episode-num>
-  <category lang="is">Menning</category>
- </programme>
- <programme start="20261209151000 +0000" stop="20261209154925 +0000" channel="RUV.is">
-  <title lang="is">Manstu gamla daga? - Söngur og síld</title>
-  <sub-title lang="is">Söngur og síld</sub-title>
   <category lang="is">Menning</category>
  </programme>
  <programme start="20261209155000 +0000" stop="20261209163231 +0000" channel="RUV.is">
@@ -2665,7 +2326,7 @@ http://dagskra.ruv.is/nanar/30818/</desc>
   <sub-title lang="is">Ást og harmonía seinni hluti</sub-title>
   <desc lang="is">Þegar afi ykkar er búin að þjálfa ykkur sem skrímslaveiðimenn, þá er ekkert annað í stöðunni en að veiða öll skrímslin! Það er þó eitt vandamál, krakkarnir elska skrímslin og vilja helst bara bjarga þeim. Það geta þau gert á meðan afi blundar, eða hvað?
 http://dagskra.ruv.is/nanar/35851/</desc>
-  <episode-num system="onscreen">29/52</episode-num>
+  <episode-num system="onscreen">28/52</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261209181600 +0000" stop="20261209181900 +0000" channel="RUV.is">
@@ -2686,7 +2347,7 @@ http://dagskra.ruv.is/nanar/35905/</desc>
   <desc lang="is">Helstu fréttir settar fram á einfaldan og aðgengilegan hátt. 
 Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.
 http://dagskra.ruv.is/nanar/32177/</desc>
-  <episode-num system="onscreen">154/162</episode-num>
+  <episode-num system="onscreen">144/162</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261209182500 +0000" stop="20261209184955 +0000" channel="RUV.is">
@@ -2775,16 +2436,16 @@ http://dagskra.ruv.is/nanar/30389/</desc>
   <category lang="is">Fræðsla</category>
  </programme>
  <programme start="20261210134000 +0000" stop="20261210134310 +0000" channel="RUV.is">
-  <title lang="is">Jólalag dagsins</title>
+  <title lang="is">Jólalag dagsins - Stefán Hilmarsson - Það má ekki gleyma því</title>
   <sub-title lang="is">Stefán Hilmarsson - Það má ekki gleyma því</sub-title>
-  <desc lang="is">Íslenskt tónlistarfólk flytur jólalög.
-http://dagskra.ruv.is/nanar/32621/</desc>
   <episode-num system="onscreen">6/20</episode-num>
   <category lang="is">Skemmtun</category>
  </programme>
  <programme start="20261210134000 +0000" stop="20261210134310 +0000" channel="RUV.is">
-  <title lang="is">Jólalag dagsins - Stefán Hilmarsson - Það má ekki gleyma því</title>
+  <title lang="is">Jólalag dagsins</title>
   <sub-title lang="is">Stefán Hilmarsson - Það má ekki gleyma því</sub-title>
+  <desc lang="is">Íslenskt tónlistarfólk flytur jólalög.
+http://dagskra.ruv.is/nanar/32621/</desc>
   <episode-num system="onscreen">6/20</episode-num>
   <category lang="is">Skemmtun</category>
  </programme>
@@ -2997,7 +2658,7 @@ http://dagskra.ruv.is/nanar/27965/</desc>
   <sub-title lang="is">12. Andleg þjálfun</sub-title>
   <desc lang="is">Fjórir efnilegir knattspyrnuiðkendur. Einn draumur. Ekkert er sjálfgefið. Sumir berjast fyrir því að falla inn í hópinn, aðrir fyrir því að valda ekki vonbrigðum. Serían er á norsku með íslenskum texta.
 Leon lendir í klemmu þegar Amund vill hefna sín.</desc>
-  <episode-num system="onscreen">11/14</episode-num>
+  <episode-num system="onscreen">12/14</episode-num>
  </programme>
  <programme start="20261211181000 +0000" stop="20261211181741 +0000" channel="RUV.is">
   <title lang="is">Skólalíf í Grænlandi</title>
@@ -3108,16 +2769,16 @@ Vera rannsakar andlát ungrar konu sem fannst nálægt lestarteinum. Leikstjóri
   <episode-num system="onscreen">26/49</episode-num>
  </programme>
  <programme start="20261212070400 +0000" stop="20261212071157 +0000" channel="RUV.is">
-  <title lang="is">Fílsi og vélarnar II - Beltavél</title>
-  <sub-title lang="is">Fantus og maskinerne</sub-title>
-  <episode-num system="onscreen">3/6</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261212070400 +0000" stop="20261212071157 +0000" channel="RUV.is">
   <title lang="is">Fílsi og vélarnar II</title>
   <sub-title lang="is">Fantus og maskinerne</sub-title>
   <desc lang="is">Fjólublái fíllinn Fílsi lærir ýmislegt um allskonar mismunandi vélar.
 http://dagskra.ruv.is/nanar/35275/</desc>
+  <episode-num system="onscreen">3/6</episode-num>
+  <category lang="is">Börn</category>
+ </programme>
+ <programme start="20261212070400 +0000" stop="20261212071157 +0000" channel="RUV.is">
+  <title lang="is">Fílsi og vélarnar II - Beltavél</title>
+  <sub-title lang="is">Fantus og maskinerne</sub-title>
   <episode-num system="onscreen">3/6</episode-num>
   <category lang="is">Börn</category>
  </programme>
@@ -3152,14 +2813,14 @@ http://dagskra.ruv.is/nanar/36596/</desc>
   <episode-num system="onscreen">3/7</episode-num>
  </programme>
  <programme start="20261212074200 +0000" stop="20261212074905 +0000" channel="RUV.is">
-  <title lang="is">Blæja III - Karríleiðangur</title>
-  <sub-title lang="is">Bluey</sub-title>
- </programme>
- <programme start="20261212074200 +0000" stop="20261212074905 +0000" channel="RUV.is">
   <title lang="is">Blæja III</title>
   <sub-title lang="is">Bluey</sub-title>
   <desc lang="is">Þriðja þáttaröðin um hina vinsælu Blæju og Hælbein fjölskylduna. Daglegt líf fjölskyldunnar gengur sinn vanagang, en hins vegar er enginn dagur eins þegar Blæja og Bára eiga í hlut.</desc>
   <episode-num system="onscreen">8/25</episode-num>
+ </programme>
+ <programme start="20261212074200 +0000" stop="20261212074905 +0000" channel="RUV.is">
+  <title lang="is">Blæja III - Karríleiðangur</title>
+  <sub-title lang="is">Bluey</sub-title>
  </programme>
  <programme start="20261212074900 +0000" stop="20261212075201 +0000" channel="RUV.is">
   <title lang="is">Ofurdýr í náttúrunni</title>
@@ -3239,17 +2900,17 @@ http://dagskra.ruv.is/nanar/34093/</desc>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261212100000 +0000" stop="20261212102255 +0000" channel="RUV.is">
+  <title lang="is">Ævar vísindamaður III - Aukaþáttur</title>
+  <sub-title lang="is">Aukaþáttur</sub-title>
+  <episode-num system="onscreen">9/9</episode-num>
+  <category lang="is">Börn</category>
+ </programme>
+ <programme start="20261212100000 +0000" stop="20261212102255 +0000" channel="RUV.is">
   <title lang="is">Ævar vísindamaður III</title>
   <sub-title lang="is">Aukaþáttur</sub-title>
   <desc lang="is">Þáttaröð frá 2015 úr smiðju Ævars vísindamanns. Í þessari þáttaröð leggur Ævar allt undir. Laufblásara-knúin svifbretti, segulskór og skordýrahamborgari eru bara nokkrar af þeim æsispennandi tilraunum sem koma fyrir. Dagskrárgerð: Ævar Þór Benediktsson og Eggert Gunnarsson
 Við tókum upp svo mikið af efni í ár að við hreinlega urðum að gera aukaþátt. Í honum skoðum við hvers vegna fólk er ekki allt eins á litinn, heimsækjum Könnunarsögusafnið á Húsavík og athugum hvort fiskar geta hlustað á Rolling Stones. Sprengjugengið verður á sínum stað, við rannsökum gervigreind og ótalmargt fleira!
 http://dagskra.ruv.is/nanar/21245/</desc>
-  <episode-num system="onscreen">9/9</episode-num>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261212100000 +0000" stop="20261212102255 +0000" channel="RUV.is">
-  <title lang="is">Ævar vísindamaður III - Aukaþáttur</title>
-  <sub-title lang="is">Aukaþáttur</sub-title>
   <episode-num system="onscreen">9/9</episode-num>
   <category lang="is">Börn</category>
  </programme>
@@ -3273,17 +2934,17 @@ http://dagskra.ruv.is/nanar/24597/</desc>
   <episode-num system="onscreen">12/29</episode-num>
  </programme>
  <programme start="20261212114000 +0000" stop="20261212114529 +0000" channel="RUV.is">
+  <title lang="is">Jólaminningar - Englahár og eplalykt 1996</title>
+  <sub-title lang="is">Englahár og eplalykt 1996</sub-title>
+  <category lang="is">Gullkistan</category>
+ </programme>
+ <programme start="20261212114000 +0000" stop="20261212114529 +0000" channel="RUV.is">
   <title lang="is">Jólaminningar</title>
   <sub-title lang="is">Englahár og eplalykt 1996</sub-title>
   <desc lang="is">Jólaminningar úr safni RÚV.
 Ingibjörg Sólrún Gísladóttir og Davíð Oddsson fá óvæntar jólaminningagjafir.
 http://dagskra.ruv.is/nanar/34149/</desc>
   <episode-num system="onscreen">7/22</episode-num>
-  <category lang="is">Gullkistan</category>
- </programme>
- <programme start="20261212114000 +0000" stop="20261212114529 +0000" channel="RUV.is">
-  <title lang="is">Jólaminningar - Englahár og eplalykt 1996</title>
-  <sub-title lang="is">Englahár og eplalykt 1996</sub-title>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261212114500 +0000" stop="20261212122500 +0000" channel="RUV.is">
@@ -3328,17 +2989,17 @@ Leikur í milliriðli á EM kvenna í handbolta.</desc>
   <episode-num system="onscreen">25/44</episode-num>
  </programme>
  <programme start="20261212154000 +0000" stop="20261212160455 +0000" channel="RUV.is">
+  <title lang="is">Spaugstofan 2005-2006 - Jólaþáttur</title>
+  <sub-title lang="is">3. desember 2005</sub-title>
+  <category lang="is">Gullkistan</category>
+ </programme>
+ <programme start="20261212154000 +0000" stop="20261212160455 +0000" channel="RUV.is">
   <title lang="is">Spaugstofan 2005-2006</title>
   <sub-title lang="is">3. desember 2005</sub-title>
   <desc lang="is">Leikararnir Karl Ágúst, Pálmi, Randver, Sigurður og Örn túlka atburði líðandi stundar eins og þeim einum er lagið. Stjórn upptöku: Björn Emilsson.
 Gestaleikkonan Edda Arnljótsdóttir slæst í hópinn þegar Spaugstofan tekur fyrir jólastressið – með jólaeftirliti á heimilum, föndri úr pitsu og jólagjöfum sem enda stundum á bráðamóttökunni.
 http://www.ruv.is/spaugstofan</desc>
   <episode-num system="onscreen">12/28</episode-num>
-  <category lang="is">Gullkistan</category>
- </programme>
- <programme start="20261212154000 +0000" stop="20261212160455 +0000" channel="RUV.is">
-  <title lang="is">Spaugstofan 2005-2006 - Jólaþáttur</title>
-  <sub-title lang="is">3. desember 2005</sub-title>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261212160500 +0000" stop="20261212163137 +0000" channel="RUV.is">
@@ -3364,7 +3025,7 @@ Samband Karls og Heinrichs súrnar þegar þeir festast í Gróttuvita.</desc>
  <programme start="20261212173000 +0000" stop="20261212182500 +0000" channel="RUV.is">
   <title lang="is">KrakkaRÚV</title>
   <desc lang="is">http://dagskra.ruv.is/nanar/34361/</desc>
-  <episode-num system="onscreen">31/200</episode-num>
+  <episode-num system="onscreen">37/200</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261212173100 +0000" stop="20261212175621 +0000" channel="RUV.is">
@@ -3376,13 +3037,13 @@ Samband Karls og Heinrichs súrnar þegar þeir festast í Gróttuvita.</desc>
   <title lang="is">Kóngulóarstrákurinn og frábæru vinir hans</title>
   <sub-title lang="is">Spindill snýst í hringi</sub-title>
   <desc lang="is">Kóngulóarstrákurinn og frábæru vinir hans berjast gegn illmennum á götum New York borgar.</desc>
-  <episode-num system="onscreen">13/25</episode-num>
+  <episode-num system="onscreen">15/25</episode-num>
  </programme>
  <programme start="20261212181900 +0000" stop="20261212182613 +0000" channel="RUV.is">
   <title lang="is">Kraftaflan</title>
   <sub-title lang="is">Kraftafmæli</sub-title>
   <desc lang="is">Kraftaflan, stórkostlegasta kartöfluofurhetja heims, tekst á við Slæmu Ertuna á göngum matvörubúðarinnar.</desc>
-  <episode-num system="onscreen">13/52</episode-num>
+  <episode-num system="onscreen">15/52</episode-num>
  </programme>
  <programme start="20261212182500 +0000" stop="20261212184800 +0000" channel="RUV.is">
   <title lang="is">Jól með Price og Blomsterberg</title>
@@ -3469,7 +3130,7 @@ http://dagskra.ruv.is/nanar/34298/</desc>
   <title lang="is">Sandkassinn</title>
   <sub-title lang="is">Fangi</sub-title>
   <desc lang="is">Í Sandkassanum er fjallað um samvinnu og ágreining systkina. Brói og Mæja eru ólík systkini og lenda í ýmsum ævintýrum í sandkassanum.</desc>
-  <episode-num system="onscreen">13/26</episode-num>
+  <episode-num system="onscreen">14/26</episode-num>
  </programme>
  <programme start="20261213070900 +0000" stop="20261213071400 +0000" channel="RUV.is">
   <title lang="is">Molang V</title>
@@ -3508,7 +3169,7 @@ http://dagskra.ruv.is/nanar/35983/</desc>
   <sub-title lang="is">Bluey</sub-title>
   <desc lang="is">Fyrsta þáttaröðin af hinni vinsælu Blæju. Blæja er sex ára hundur sem er stútfull af óstöðvandi gleði. Allir venjulegir hlutir geta orðið ævintýri hjá Blæju og fjölskyldu hennar.
 http://dagskra.ruv.is/nanar/31684/</desc>
-  <episode-num system="onscreen">52/52</episode-num>
+  <episode-num system="onscreen">38/52</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261213075000 +0000" stop="20261213081304 +0000" channel="RUV.is">
@@ -3889,7 +3550,7 @@ http://dagskra.ruv.is/nanar/31684/</desc>
   <desc lang="is">Helstu fréttir settar fram á einfaldan og aðgengilegan hátt. 
 Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.
 http://dagskra.ruv.is/nanar/32177/</desc>
-  <episode-num system="onscreen">156/162</episode-num>
+  <episode-num system="onscreen">146/162</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261214182500 +0000" stop="20261214185249 +0000" channel="RUV.is">
@@ -3975,17 +3636,17 @@ http://dagskra.ruv.is/nanar/30389/</desc>
   <category lang="is">Fræðsla</category>
  </programme>
  <programme start="20261215134000 +0000" stop="20261215134518 +0000" channel="RUV.is">
+  <title lang="is">Jólaminningar - Englahár og eplalykt 1997</title>
+  <sub-title lang="is">Englahár og eplalykt 1997</sub-title>
+  <category lang="is">Gullkistan</category>
+ </programme>
+ <programme start="20261215134000 +0000" stop="20261215134518 +0000" channel="RUV.is">
   <title lang="is">Jólaminningar</title>
   <sub-title lang="is">Englahár og eplalykt 1997</sub-title>
   <desc lang="is">Jólaminningar úr safni RÚV.
 Sigurður Sveinsson, Össur Skarphéðinsson, Guðrún Ásmundsdóttir og Ólafur Jóhann Ólafsson segja frá óvenjulegum jólaminningum.
 http://dagskra.ruv.is/nanar/34149/</desc>
   <episode-num system="onscreen">2/22</episode-num>
-  <category lang="is">Gullkistan</category>
- </programme>
- <programme start="20261215134000 +0000" stop="20261215134518 +0000" channel="RUV.is">
-  <title lang="is">Jólaminningar - Englahár og eplalykt 1997</title>
-  <sub-title lang="is">Englahár og eplalykt 1997</sub-title>
   <category lang="is">Gullkistan</category>
  </programme>
  <programme start="20261215135000 +0000" stop="20261215153500 +0000" channel="RUV.is">
@@ -4249,6 +3910,11 @@ http://dagskra.ruv.is/nanar/35851/</desc>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261216181700 +0000" stop="20261216182001 +0000" channel="RUV.is">
+  <title lang="is">Jólamolar KrakkaRÚV - Jól í hjarta</title>
+  <sub-title lang="is">Jól í hjarta</sub-title>
+  <category lang="is">Börn</category>
+ </programme>
+ <programme start="20261216181700 +0000" stop="20261216182001 +0000" channel="RUV.is">
   <title lang="is">Jólamolar KrakkaRÚV</title>
   <sub-title lang="is">Jól í hjarta</sub-title>
   <desc lang="is">Allskonar skemmtilegir og jólalegir molar úr barnaefni síðustu áratuga. Dagskrárgerð: Karl Pálsson
@@ -4256,17 +3922,12 @@ http://dagskra.ruv.is/nanar/29494/</desc>
   <episode-num system="onscreen">19/29</episode-num>
   <category lang="is">Börn</category>
  </programme>
- <programme start="20261216181700 +0000" stop="20261216182001 +0000" channel="RUV.is">
-  <title lang="is">Jólamolar KrakkaRÚV - Jól í hjarta</title>
-  <sub-title lang="is">Jól í hjarta</sub-title>
-  <category lang="is">Börn</category>
- </programme>
  <programme start="20261216182000 +0000" stop="20261216182500 +0000" channel="RUV.is">
   <title lang="is">Krakkafréttir (með táknmálstúlkun)</title>
   <desc lang="is">Helstu fréttir settar fram á einfaldan og aðgengilegan hátt. 
 Umsjón: Ari Páll Karlsson, Embla Bachmann og Snæ Humadóttir. Ritstjórn: Ari Páll Karlsson.
 http://dagskra.ruv.is/nanar/32177/</desc>
-  <episode-num system="onscreen">148/162</episode-num>
+  <episode-num system="onscreen">158/162</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261216182500 +0000" stop="20261216184639 +0000" channel="RUV.is">
@@ -4396,16 +4057,16 @@ http://dagskra.ruv.is/nanar/19114/</desc>
   <category lang="is">Menning</category>
  </programme>
  <programme start="20261217151500 +0000" stop="20261217155752 +0000" channel="RUV.is">
-  <title lang="is">Matarmenning - Jólamatur</title>
-  <sub-title lang="is">Madmagasinet</sub-title>
-  <episode-num system="onscreen">4/4</episode-num>
- </programme>
- <programme start="20261217151500 +0000" stop="20261217155752 +0000" channel="RUV.is">
   <title lang="is">Matarmenning</title>
   <sub-title lang="is">Madmagasinet</sub-title>
   <desc lang="is">Fróðlegir danskir þættir þar sem þáttastjórnendur rannsaka matinn sem við borðum dags daglega.
 http://dagskra.ruv.is/nanar/28762/</desc>
   <episode-num system="onscreen">2/4</episode-num>
+ </programme>
+ <programme start="20261217151500 +0000" stop="20261217155752 +0000" channel="RUV.is">
+  <title lang="is">Matarmenning - Jólamatur</title>
+  <sub-title lang="is">Madmagasinet</sub-title>
+  <episode-num system="onscreen">4/4</episode-num>
  </programme>
  <programme start="20261217160000 +0000" stop="20261217165325 +0000" channel="RUV.is">
   <title lang="is">Jólastundin 2021 með Ragnhildi Steinunni og Sveppa</title>
@@ -4436,7 +4097,7 @@ http://dagskra.ruv.is/nanar/24597/</desc>
  <programme start="20261217173000 +0000" stop="20261217182000 +0000" channel="RUV.is">
   <title lang="is">KrakkaRÚV</title>
   <desc lang="is">http://dagskra.ruv.is/nanar/34361/</desc>
-  <episode-num system="onscreen">164/200</episode-num>
+  <episode-num system="onscreen">162/200</episode-num>
   <category lang="is">Börn</category>
  </programme>
  <programme start="20261217173100 +0000" stop="20261217175328 +0000" channel="RUV.is">
@@ -4623,11 +4284,6 @@ http://dagskra.ruv.is/nanar/24597/</desc>
   <episode-num system="onscreen">18/24</episode-num>
  </programme>
  <programme start="20261218175300 +0000" stop="20261218180506 +0000" channel="RUV.is">
-  <title lang="is">Týndu jólin - Álfarykið</title>
-  <sub-title lang="is">3. Álfarykið</sub-title>
-  <category lang="is">Börn</category>
- </programme>
- <programme start="20261218175300 +0000" stop="20261218180506 +0000" channel="RUV.is">
   <title lang="is">Týndu jólin</title>
   <sub-title lang="is">3. Álfarykið</sub-title>
   <desc lang="is">Þorri og Þura ætla að undirbúa jólin saman, taka til, þrífa og pakka inn jólagjöfum. Þau eru alveg að springa úr jólaspenningi og skoða auglýsingabæklinga verslana sem flæða úr póstkössunum þeirra. Innan um alla bæklinganna finna þau dularfult bréf. Einhver hefur stolið öllu jólaskrautinu og gjöfunum þeirra og þar af leiðandi, að mati Þorra og Þuru, verða engin jól. Eða hvað?
@@ -4637,12 +4293,17 @@ http://dagskra.ruv.is/nanar/27965/</desc>
   <episode-num system="onscreen">3/4</episode-num>
   <category lang="is">Börn</category>
  </programme>
+ <programme start="20261218175300 +0000" stop="20261218180506 +0000" channel="RUV.is">
+  <title lang="is">Týndu jólin - Álfarykið</title>
+  <sub-title lang="is">3. Álfarykið</sub-title>
+  <category lang="is">Börn</category>
+ </programme>
  <programme start="20261218180500 +0000" stop="20261218181228 +0000" channel="RUV.is">
   <title lang="is">Kameljón I</title>
   <sub-title lang="is">13. Ég styð þig</sub-title>
   <desc lang="is">Fjórir efnilegir knattspyrnuiðkendur. Einn draumur. Ekkert er sjálfgefið. Sumir berjast fyrir því að falla inn í hópinn, aðrir fyrir því að valda ekki vonbrigðum. Serían er á norsku með íslenskum texta.
 Leon þarf að taka ómögulega ákvörðun. Á hann að tryggja sig inn í svæðaprufurnar eða stinga af og vara vin sinn við?</desc>
-  <episode-num system="onscreen">12/14</episode-num>
+  <episode-num system="onscreen">13/14</episode-num>
  </programme>
  <programme start="20261218181200 +0000" stop="20261218181927 +0000" channel="RUV.is">
   <title lang="is">Skólalíf í Grænlandi</title>
@@ -4658,17 +4319,17 @@ Draumur Jojo hefur ræst og hann er kominn með sinn eigin einleik. En það er 
   <episode-num system="onscreen">10/10</episode-num>
  </programme>
  <programme start="20261218185000 +0000" stop="20261218185214 +0000" channel="RUV.is">
+  <title lang="is">Jólalag dagsins - Króli - Það snjóar</title>
+  <sub-title lang="is">Króli - Það snjóar</sub-title>
+  <episode-num system="onscreen">11/20</episode-num>
+  <category lang="is">Skemmtun</category>
+ </programme>
+ <programme start="20261218185000 +0000" stop="20261218185214 +0000" channel="RUV.is">
   <title lang="is">Jólalag dagsins</title>
   <sub-title lang="is">Króli - Það snjóar</sub-title>
   <desc lang="is">Íslenskt tónlistarfólk flytur jólalög.
 http://dagskra.ruv.is/nanar/32621/</desc>
   <episode-num system="onscreen">12/20</episode-num>
-  <category lang="is">Skemmtun</category>
- </programme>
- <programme start="20261218185000 +0000" stop="20261218185214 +0000" channel="RUV.is">
-  <title lang="is">Jólalag dagsins - Króli - Það snjóar</title>
-  <sub-title lang="is">Króli - Það snjóar</sub-title>
-  <episode-num system="onscreen">11/20</episode-num>
   <category lang="is">Skemmtun</category>
  </programme>
  <programme start="20261218190000 +0000" stop="20261218192700 +0000" channel="RUV.is">
@@ -4859,6 +4520,10 @@ http://dagskra.ruv.is/nanar/35919/</desc>
   <episode-num system="onscreen">16/30</episode-num>
  </programme>
  <programme start="20261219093500 +0000" stop="20261219100020 +0000" channel="RUV.is">
+  <title lang="is">Stundin okkar - Tökum á loft I - Jólastundin</title>
+  <sub-title lang="is">Jólastundin 2024</sub-title>
+ </programme>
+ <programme start="20261219093500 +0000" stop="20261219100020 +0000" channel="RUV.is">
   <title lang="is">Stundin okkar - Tökum á loft I</title>
   <sub-title lang="is">Jólastundin 2024</sub-title>
   <desc lang="is">Loft hefur svifið um loftin blá frá örófi alda án þess að lenda nokkurn tímann á jörðu. Það kynnist ævintýralegri tilvist mannsbarna í gegnum sjónaukann sinn og endurspeglar sjálft sig í þeim.
@@ -4866,10 +4531,6 @@ Loft er ekki vant því að halda upp á jólin í faðmi mannorma en Áróru, S
 Það fer þó ekki betur en svo að Loft klúðrar málunum og Sjón fer á stúfana að leita lausna. Áður en hún veit af er hún lögst í ferðalag um fortíð og nútíð samtímis og rekst á ferðum sínum á hljómsveitina Flott, sem kveður um hana Grýlu gömlu.
 http://dagskra.ruv.is/nanar/36024/</desc>
   <episode-num system="onscreen">10/11</episode-num>
- </programme>
- <programme start="20261219093500 +0000" stop="20261219100020 +0000" channel="RUV.is">
-  <title lang="is">Stundin okkar - Tökum á loft I - Jólastundin</title>
-  <sub-title lang="is">Jólastundin 2024</sub-title>
  </programme>
  <programme start="20261219100000 +0000" stop="20261219104015 +0000" channel="RUV.is">
   <title lang="is">Jólastjarnan</title>
@@ -4985,7 +4646,7 @@ http://dagskra.ruv.is/nanar/15982/</desc>
   <title lang="is">Fréttir</title>
   <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 http://dagskra.ruv.is/nanar/30762/</desc>
-  <episode-num system="onscreen">101/120</episode-num>
+  <episode-num system="onscreen">101/377</episode-num>
   <category lang="is">Fréttaefni</category>
  </programme>
  <programme start="20261219192500 +0000" stop="20261219193500 +0000" channel="RUV.is">
@@ -5019,42 +4680,298 @@ http://dagskra.ruv.is/nanar/30766/</desc>
 http://dagskra.ruv.is/nanar/34770/</desc>
   <category lang="is">Tónleikar</category>
  </programme>
- <programme start="20261128173000 +0000" stop="20261128190000 +0000" channel="RUV2.is">
+ <programme start="20261220070000 +0000" stop="20261220100000 +0000" channel="RUV.is">
   <title lang="is">KrakkaRÚV</title>
   <desc lang="is">http://dagskra.ruv.is/nanar/34361/</desc>
-  <episode-num system="onscreen">35/200</episode-num>
+  <episode-num system="onscreen">176/200</episode-num>
   <category lang="is">Börn</category>
  </programme>
- <programme start="20261128173100 +0000" stop="20261128175410 +0000" channel="RUV2.is">
-  <title lang="is">Kóngulóarstrákurinn og frábæru vinir hans</title>
-  <sub-title lang="is">Grænir fingur</sub-title>
-  <desc lang="is">Kóngulóarstrákurinn og frábæru vinir hans berjast gegn illmennum á götum New York borgar.</desc>
-  <episode-num system="onscreen">13/25</episode-num>
+ <programme start="20261220070100 +0000" stop="20261220070553 +0000" channel="RUV.is">
+  <title lang="is">Smástund II</title>
+  <sub-title lang="is">Skófla, fata og göngum, göngum</sub-title>
+  <desc lang="is">Smástund hentar vel fyrir þau allra yngstu, í hverjum þætti lærum við orð, liti, tölur og tónlist. Dagskrárgerð: Agnes Wild. Tónlist: Sigrún Harðardóttir.
+http://dagskra.ruv.is/nanar/34298/</desc>
+  <episode-num system="onscreen">8/8</episode-num>
+  <category lang="is">Börn</category>
  </programme>
- <programme start="20261128175400 +0000" stop="20261128180113 +0000" channel="RUV2.is">
+ <programme start="20261220070100 +0000" stop="20261220070553 +0000" channel="RUV.is">
+  <title lang="is">Smástund II - Skófla, fata og göngum, göngum</title>
+  <sub-title lang="is">Skófla, fata og göngum, göngum</sub-title>
+  <episode-num system="onscreen">8/8</episode-num>
+  <category lang="is">Börn</category>
+ </programme>
+ <programme start="20261220070600 +0000" stop="20261220070905 +0000" channel="RUV.is">
+  <title lang="is">Sandkassinn</title>
+  <sub-title lang="is">Snjókarlinn</sub-title>
+  <desc lang="is">Í Sandkassanum er fjallað um samvinnu og ágreining systkina. Brói og Mæja eru ólík systkini og lenda í ýmsum ævintýrum í sandkassanum.</desc>
+  <episode-num system="onscreen">14/26</episode-num>
+ </programme>
+ <programme start="20261220070900 +0000" stop="20261220071400 +0000" channel="RUV.is">
+  <title lang="is">Molang V</title>
+  <sub-title lang="is">Molang V</sub-title>
+  <desc lang="is">Krúttlegir og vinalegir þættir fyrir þau allra yngstu. Molang er búttaður lítill „kanínugrís“. Hún er sérvitur, glaðvær og áhugasöm. Besti vinur hennar er litli hænuunginn Piu Piu. Molang er kóresk teiknimyndapersóna og afskaplega vinsæl í heimalandinu.</desc>
+  <episode-num system="onscreen">4/52</episode-num>
+ </programme>
+ <programme start="20261220071400 +0000" stop="20261220072053 +0000" channel="RUV.is">
+  <title lang="is">Lalli II</title>
+  <sub-title lang="is">Lalli, teiknaðu stork</sub-title>
+  <desc lang="is">Önnur þáttaröð um Lalla, sem færir ykkur allan heiminn þegar hann grípur litina sína. Hann er svo flinkur að teikna hann Lalli!
+http://dagskra.ruv.is/nanar/35983/</desc>
+  <episode-num system="onscreen">34/39</episode-num>
+  <category lang="is">Börn</category>
+ </programme>
+ <programme start="20261220072100 +0000" stop="20261220072938 +0000" channel="RUV.is">
+  <title lang="is">Hæ Sámur III</title>
+  <sub-title lang="is">Hey Duggee III</sub-title>
+  <desc lang="is">Þriðja þáttaröðin um vinalega hundinn Sám og krílin sem vinna sér inn merki á leikskólanum hans.</desc>
+  <episode-num system="onscreen">32/52</episode-num>
+ </programme>
+ <programme start="20261220072800 +0000" stop="20261220073603 +0000" channel="RUV.is">
+  <title lang="is">Sögur snjómannsins 4</title>
+  <sub-title lang="is">Yeti Tales</sub-title>
+  <desc lang="is">Huggulegir þættir þar sem snjómaðurinn les úr sínum uppáhaldsbókum fyrir litlu mýsnar í bókabúðinni.</desc>
+  <episode-num system="onscreen">41/52</episode-num>
+ </programme>
+ <programme start="20261220073600 +0000" stop="20261220074319 +0000" channel="RUV.is">
+  <title lang="is">Leynilundur</title>
+  <sub-title lang="is">Hullet i Hækken</sub-title>
+  <desc lang="is">Flóra er níu ára og finnur gat í limgerðinu úti í garði. Hún skríður í gegn og er skyndilega stödd í skóginum endalausa – galdraheimi þar sem allt getur gerst. Þar ráfa um skrítnar og stórkostlegar verur. Þær lenda í ýmiss konar vandræðum og enginn getur hjálpað þeim – nema kannski Flóra sjálf?</desc>
+  <episode-num system="onscreen">14/26</episode-num>
+ </programme>
+ <programme start="20261220074300 +0000" stop="20261220075005 +0000" channel="RUV.is">
+  <title lang="is">Blæja I</title>
+  <sub-title lang="is">Bluey</sub-title>
+  <desc lang="is">Fyrsta þáttaröðin af hinni vinsælu Blæju. Blæja er sex ára hundur sem er stútfull af óstöðvandi gleði. Allir venjulegir hlutir geta orðið ævintýri hjá Blæju og fjölskyldu hennar.
+http://dagskra.ruv.is/nanar/31684/</desc>
+  <episode-num system="onscreen">39/52</episode-num>
+  <category lang="is">Börn</category>
+ </programme>
+ <programme start="20261220075000 +0000" stop="20261220081304 +0000" channel="RUV.is">
+  <title lang="is">Kúlugúbbarnir</title>
+  <sub-title lang="is">Bubble Guppies III</sub-title>
+  <desc lang="is">Krúttlegir teiknimyndaþættir um litla hafbúa sem eru saman í bekk og elska að syngja og dansa. Kennarinn þeirra er hress gullfiskur sem kennir þeim ýmislegt um lífið og tilveruna.
+http://dagskra.ruv.is/nanar/36786/</desc>
+  <episode-num system="onscreen">20/25</episode-num>
+ </programme>
+ <programme start="20261220081300 +0000" stop="20261220082405 +0000" channel="RUV.is">
+  <title lang="is">Krílin</title>
+  <sub-title lang="is">Riddara Risaeðla</sub-title>
+  <desc lang="is">Leikföngin í Háaloftsbæ lifna við og breyta hversdagslegum hlutum í stórskemmtilegar uppfinningar. Krílin eru nefnilega snillingar í að nota ímyndunaraflið og um leið hvetja börn til þess að skapa og prófa sig áfram.</desc>
+  <episode-num system="onscreen">36/51</episode-num>
+ </programme>
+ <programme start="20261220082400 +0000" stop="20261220084926 +0000" channel="RUV.is">
+  <title lang="is">Einu sinni var... Lífið</title>
+  <sub-title lang="is">Beinin og beinagrindin</sub-title>
+  <desc lang="is">Þessar þáttaraðir eru áhorfendum að góðu kunnar, enda eru þættirnir bæði afar fræðandi og skemmtilegir. Að þessu sinni fræðumst við um mannslíkamann.</desc>
+  <episode-num system="onscreen">19/26</episode-num>
+ </programme>
+ <programme start="20261220084900 +0000" stop="20261220085618 +0000" channel="RUV.is">
+  <title lang="is">Karla og Regnbogaskólinn</title>
+  <sub-title lang="is">Gormur verður étinn</sub-title>
+  <desc lang="is">Karla er 8 ára kjúklingur, sem hefur það að markmiði að halda öllum ánægðum, svo lengi sem það kemur ekki niður á lífi hennar. Hún elskar skólann sinn og alla vini sína. Hún leggur hart að sér til að þóknast öllum, en stundum ganga hlutirnir ekki alveg eins og áætlað var. Í þessum þáttum eru félagsleg samskipti og tilfinningar þeim tengd könnuð út frá heimi krakkanna. Hvað er rétt og hvað er rangt? Getur maður átt fleiri en einn besta vin?
+http://dagskra.ruv.is/nanar/35841/</desc>
+  <episode-num system="onscreen">22/52</episode-num>
+ </programme>
+ <programme start="20261220084900 +0000" stop="20261220085618 +0000" channel="RUV.is">
+  <title lang="is">Karla og Regnbogaskólinn - Gormur verður étinn</title>
+  <sub-title lang="is">Gormur verður étinn</sub-title>
+  <episode-num system="onscreen">22/52</episode-num>
+ </programme>
+ <programme start="20261220085600 +0000" stop="20261220090631 +0000" channel="RUV.is">
+  <title lang="is">Björnis Brunabangsi III</title>
+  <sub-title lang="is">Úlfur úlfur</sub-title>
+  <desc lang="is">Í þessari seríu fylgjumst við með hetjunni Björnis brunabangsa, sem elskar að keyra slökkviliðsbíl og slökkva elda. Á hverjum einasta degi leysir hann spennandi verkefni með hjálp frá samstarfsfólki sínu.</desc>
+  <episode-num system="onscreen">9/10</episode-num>
+ </programme>
+ <programme start="20261220090600 +0000" stop="20261220091145 +0000" channel="RUV.is">
+  <title lang="is">Gaur og Groddur</title>
+  <sub-title lang="is">Ljósabaráttan</sub-title>
+  <desc lang="is">Gaur og Goddur eru bestu vinir sem gera allt til að bjarga sér í heimi þar sem ekkert fæst gefins. Saman lenda þeir í stórfurðulegum uppákomum, takast á við óvæntar hættur og láta ekkert stöðva sig!</desc>
+  <episode-num system="onscreen">55/60</episode-num>
+ </programme>
+ <programme start="20261220091200 +0000" stop="20261220093342 +0000" channel="RUV.is">
+  <title lang="is">Sögur úr Andabæ</title>
+  <sub-title lang="is">Skelfileg starfsþjálfun hjá Markúsi Goggs</sub-title>
+  <desc lang="is">Teiknimyndaþættir um moldríku öndina Jóakim aðalönd, seinheppna frænda hans, Andrés önd, og félaga þeirra í Andabæ.</desc>
+  <episode-num system="onscreen">8/25</episode-num>
+ </programme>
+ <programme start="20261220093300 +0000" stop="20261220094013 +0000" channel="RUV.is">
   <title lang="is">Kraftaflan</title>
-  <sub-title lang="is">Tvöföld kleinuhringjabjörgun</sub-title>
+  <sub-title lang="is">Þorparabeltið</sub-title>
   <desc lang="is">Kraftaflan, stórkostlegasta kartöfluofurhetja heims, tekst á við Slæmu Ertuna á göngum matvörubúðarinnar.</desc>
-  <episode-num system="onscreen">13/52</episode-num>
+  <episode-num system="onscreen">6/52</episode-num>
  </programme>
- <programme start="20261128180100 +0000" stop="20261128182318 +0000" channel="RUV2.is">
-  <title lang="is">Hvolpasveitin VI</title>
-  <sub-title lang="is">Paw Patrol</sub-title>
-  <desc lang="is">Sjötta serían af Hvolpsveitinni þar sem uppáhalds hvolparnir okkar lenda í nýjum ævintýrum og leysa skemmtilegt verkefni.</desc>
-  <episode-num system="onscreen">13/26</episode-num>
+ <programme start="20261220094000 +0000" stop="20261220100000 +0000" channel="RUV.is">
+  <title lang="is">Stundin okkar-Tökum á loft V</title>
+  <sub-title lang="is">11. Skammdegisléttlyndi</sub-title>
+  <desc lang="is">Elsti sjónvarpsþáttur landsins snýr aftur með ný ævintýri! 
+Áróra heldur áfram að kanna heiminn og takast á við ný verkefni. Þegar Máni og fleiri vinir flytja burt tekur nýr kafli við og Áróra kynnist nýjum krökkum í sumarbúðunum. Með Loft og Sjón sér við hlið uppgötvar hún að  ný ævintýri bíða alltaf handan við hornið.
+Skammdegið er skollið á og Áróra skilur ekkert í því að það sé dagur þegar allt lítur út eins og nótt. Lofti leiðist í myrkrinu og Áróra ráðleggur því að leggja kapal – en Loft tekur það aðeins of bókstaflega!</desc>
+  <episode-num system="onscreen">11/11</episode-num>
  </programme>
- <programme start="20261128190000 +0000" stop="20261128192000 +0000" channel="RUV2.is">
+ <programme start="20261220100000 +0000" stop="20261220102243 +0000" channel="RUV.is">
+  <title lang="is">Jólastjarnan</title>
+  <desc lang="is">Leitin að jólastjörnunni er hafin. Börn 14 ára og yngri syngja sig inn í hjörtu þjóðarinnar og keppast um að verða jólastjarnan 2023. Umsjón: Kristinn Óli Haraldsson og Katla Þórudóttir Njálsdóttir. Upptökustjórn: Þór Freysson.
+Í lokaþætti Jólastjörnunnar komumst við að því hver ber sigur úr býtum og hlýtur titilinn Jólastjarnan 2023.
+http://dagskra.ruv.is/nanar/35408/</desc>
+  <episode-num system="onscreen">3/3</episode-num>
+  <category lang="is">Börn</category>
+ </programme>
+ <programme start="20261220102500 +0000" stop="20261220103130 +0000" channel="RUV.is">
+  <title lang="is">Aðstoðarmenn jólasveinanna - Ömmurnar og afarnir</title>
+  <sub-title lang="is">Ömmurnar og afarnir</sub-title>
+  <category lang="is">Skemmtun</category>
+ </programme>
+ <programme start="20261220102500 +0000" stop="20261220103130 +0000" channel="RUV.is">
+  <title lang="is">Aðstoðarmenn jólasveinanna</title>
+  <sub-title lang="is">Ömmurnar og afarnir</sub-title>
+  <desc lang="is">Þættir fyrir alla fjölskylduna sem fjalla um fólkið sem hjálpar okkur hinum að komast í jólaskapið. Það eru til dæmis þau sem hlaupa í skarðið fyrir jólasveinana þegar þeir eru vant við látnir, fólkið sem heldur jólaböllin, ber út póstinn og föndrar skrautið, svo fátt eitt sé nefnt.
+Í þessum þætti verður öllum boðið á jólaball á elliheimilinu á Akranesi.
+http://dagskra.ruv.is/nanar/24597/</desc>
+  <episode-num system="onscreen">9/13</episode-num>
+  <category lang="is">Skemmtun</category>
+ </programme>
+ <programme start="20261220103000 +0000" stop="20261220110055 +0000" channel="RUV.is">
+  <title lang="is">Heimilistónajól</title>
+  <desc lang="is">Skemmtiþættir fyrir alla fjölskylduna þar sem stöllurnar í Heimilistónum, þær Elva, Katla, Lolla og Vigdís, bjóða áhorfendum í heimsókn til sín í Heimilistónahúsið á aðventunni. Í þáttunum kennir ýmissa grasa og fléttast þar saman tónlist, húsráð, leikin atriði, föndurhorn, gógó-danskennsla og margt fleira jólalegt. Í hverjum þætti er einn aðalgestur og eru þeir ekki af lakari endanum: Katrín Jakobsdóttir, Baltasar Kormákur, Svanhildur Jakobsdóttir og Valdimar. Skvísurnar í Heimilistónum tryggðu sér krafta nokkurra landsþekktra leikara sem bregða sér í hin ýmsu gervi. Þeir eru: Gói Karlsson, María Heba Þorkelsdóttir, Oddur Júlíusson, Sigurður Þór Óskarsson og Þröstur Leó Gunnarsson. Leikstjórn og dagskrárgerð: Kristófer Dignus.
+http://dagskra.ruv.is/nanar/27430/</desc>
+  <episode-num system="onscreen">4/4</episode-num>
+  <category lang="is">Skemmtun</category>
+ </programme>
+ <programme start="20261220110000 +0000" stop="20261220115000 +0000" channel="RUV.is">
+  <title lang="is">Kiljan</title>
+  <desc lang="is">Þáttur sem er löngu orðinn ómissandi í bókmenntaumræðunni í landinu. Egill og bókelskir félagar hans fjalla sem fyrr um forvitnilegar bækur af ýmsum toga og úr öllum áttum. Umsjón: Egill Helgason. Dagskrárgerð: Jón Víðir Hauksson.</desc>
+  <episode-num system="onscreen">12/25</episode-num>
+ </programme>
+ <programme start="20261220115500 +0000" stop="20261220125817 +0000" channel="RUV.is">
+  <title lang="is">Kósíheit í Hveradölum</title>
+  <desc lang="is">Hljómsveitin Baggalútur býður til jólatónlistarveislu í Skíðaskálanum í Hveradölum á laugardögum í desember. Góðir gestir koma í heimsókn og flutt verða gömul og ný jólalög sem koma landsmönnum í sannkallaðan „jólafíling“. Dagskrárgerð: Baggalútur. Stjórn útsendingar: Gísli Berg.
+http://dagskra.ruv.is/nanar/31149/</desc>
+  <episode-num system="onscreen">2/3</episode-num>
+  <category lang="is">Menning</category>
+ </programme>
+ <programme start="20261220130000 +0000" stop="20261220132000 +0000" channel="RUV.is">
   <title lang="is">Fréttir (með táknmálstúlkun)</title>
   <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 http://dagskra.ruv.is/nanar/31575/</desc>
-  <episode-num system="onscreen">95/377</episode-num>
+  <episode-num system="onscreen">101/377</episode-num>
   <category lang="is">Fréttaefni</category>
+ </programme>
+ <programme start="20261220132000 +0000" stop="20261220140101 +0000" channel="RUV.is">
+  <title lang="is">Silfurdrengirnir syngja inn jólin</title>
+  <sub-title lang="is">Sølvguttene synger julen inn</sub-title>
+  <desc lang="is">Upptaka af jólatónleikum frá 2025. Norskur drengjakór flytur jólalög í Bragernes-kirkju í Drammen.</desc>
+ </programme>
+ <programme start="20261220140500 +0000" stop="20261220155000 +0000" channel="RUV.is">
+  <title lang="is">Bronsleikur</title>
+  <sub-title lang="is">EM kvenna í handbolta</sub-title>
+  <desc lang="is">Leikir á EM kvenna í handbolta.
+Bronsleikur á EM kvenna í handbolta.</desc>
+  <episode-num system="onscreen">43/44</episode-num>
+ </programme>
+ <programme start="20261220155000 +0000" stop="20261220155431 +0000" channel="RUV.is">
+  <title lang="is">Jólaminningar - Milli himins og jarðar 2000</title>
+  <sub-title lang="is">Milli himins og jarðar 2000</sub-title>
+  <category lang="is">Gullkistan</category>
+ </programme>
+ <programme start="20261220155000 +0000" stop="20261220155431 +0000" channel="RUV.is">
+  <title lang="is">Jólaminningar</title>
+  <sub-title lang="is">Milli himins og jarðar 2000</sub-title>
+  <desc lang="is">Jólaminningar úr safni RÚV.
+Spekingarnir Hersteinn Jóhannsson, Njörður Kropp og Vera Sveinbjargardóttir flytja helgileikinn á sinn einstaka hátt. Leikarar: Sigurður Sigurjónsson, Eggert Þorleifsson og Brynhildur Guðjónsdóttir.
+http://dagskra.ruv.is/nanar/34149/</desc>
+  <episode-num system="onscreen">3/22</episode-num>
+  <category lang="is">Gullkistan</category>
+ </programme>
+ <programme start="20261220155500 +0000" stop="20261220162238 +0000" channel="RUV.is">
+  <title lang="is">Tímaflakkið II</title>
+  <sub-title lang="is">Tidsrejsen</sub-title>
+  <desc lang="is">Danskt jóladagatal. Romeo er sannfærður um að dularfullt hvarf föður hans tengist tímaflakki og að afleysingakennarinn Sofie sé þar viðriðin. Til að rannsaka málið fær hann Holly, nýju stelpuna í bekknum, í lið með sér og saman reyna þau að grafa upp sannleikann. Aðalhlutverk: Frederik Thoft, Lærke Krabbe De Waal og Bebiane Ivalo Kreutzmann.</desc>
+  <episode-num system="onscreen">20/24</episode-num>
+ </programme>
+ <programme start="20261220163000 +0000" stop="20261220165000 +0000" channel="RUV.is">
+  <title lang="is">Stofan</title>
+  <desc lang="is">Umfjallanir um leiki á HM kvenna í handbolta.
+Upphitun fyrir úrslitaleik á EM kvenna í handbolta.</desc>
+  <episode-num system="onscreen">7/14</episode-num>
+ </programme>
+ <programme start="20261220165000 +0000" stop="20261220183500 +0000" channel="RUV.is">
+  <title lang="is">Úrslitaleikur</title>
+  <sub-title lang="is">EM kvenna í handbolta</sub-title>
+  <desc lang="is">Leikir á EM kvenna í handbolta.
+Úrslitaleikur á EM kvenna í handbolta.</desc>
+  <episode-num system="onscreen">44/44</episode-num>
+ </programme>
+ <programme start="20261220183500 +0000" stop="20261220185500 +0000" channel="RUV.is">
+  <title lang="is">Stofan</title>
+  <desc lang="is">Umfjallanir um leiki á HM kvenna í handbolta.
+Uppgjör á úrslitaleik EM kvenna í handbolta.</desc>
+  <episode-num system="onscreen">8/14</episode-num>
+ </programme>
+ <programme start="20261220190000 +0000" stop="20261220192000 +0000" channel="RUV.is">
+  <title lang="is">Fréttir</title>
+  <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
+http://dagskra.ruv.is/nanar/30762/</desc>
+  <episode-num system="onscreen">102/120</episode-num>
+  <category lang="is">Fréttaefni</category>
+ </programme>
+ <programme start="20261220192500 +0000" stop="20261220193500 +0000" channel="RUV.is">
+  <title lang="is">Íþróttir</title>
+  <desc lang="is">Helstu íþróttafréttir dagsins af innlendum og erlendum vettvangi.
+http://dagskra.ruv.is/nanar/30657/</desc>
+  <episode-num system="onscreen">101/120</episode-num>
+  <category lang="is">Íþróttir</category>
+ </programme>
+ <programme start="20261220193500 +0000" stop="20261220194000 +0000" channel="RUV.is">
+  <title lang="is">Veður</title>
+  <desc lang="is">Veðurfréttir.
+http://dagskra.ruv.is/nanar/30766/</desc>
+  <episode-num system="onscreen">341/367</episode-num>
+  <category lang="is">Fréttaefni</category>
+ </programme>
+ <programme start="20261220194500 +0000" stop="20261220201200 +0000" channel="RUV.is">
+  <title lang="is">Landinn</title>
+  <desc lang="is">Þáttur um mannlífið í landinu. Landinn leitar uppi skemmtilegt fólk í bæjum og sveitum og skoðar áhugaverða staði landshorna á milli. Ritstjóri er Gísli Einarsson. Aðrir umsjónarmenn: Edda Sif Pálsdóttir, Hafsteinn Vilhelmsson, Þórdís Claessen og Amanda Guðrún Bjarnadóttir. Dagskrárgerð: Jóhannes Jónsson, Björgvin Kolbeinsson, Benedikt Nikulás Anes Ketilsson, Adelina Antal og Hjalti Stefánsson.</desc>
+  <episode-num system="onscreen">13/29</episode-num>
+ </programme>
+ <programme start="20261220202000 +0000" stop="20261220205000 +0000" channel="RUV.is">
+  <title lang="is">Perlur sjónvarpsins</title>
+  <sub-title lang="is">Jólaperlur sjónvarpsins</sub-title>
+  <desc lang="is">Í safni sjónvarpsins er að finna efni allt frá stofnun þess en sjónvarpið hefur fylgt þjóðinni í sextíu ár. Helga Lára Þorsteinsdóttir og Viktoría Hermannsdóttir demba sér á kaf í safnkostinn og sýna þjóðinni valda gullmola. Áhugaverð, forvitnileg og óvenjuleg brot úr sjónvarpssögunni sem sum hafa nýlega verið gerð aðgengileg. Dagskrárgerð: Ragnheiður Thorsteinsson.
+Flakkað er aftur í tímann til að skoða aðdraganda jóla og hinar ýmsu jólahefðir sem festar hafa verið á filmu í þessum sérstaka jólaþætti af Perlum sjónvarpsins. Helga Lára Þorsteinsdóttir og Viktoría Hermannsdóttir skoða myndbrot úr safni sjónvarpsins sem tengjast jólahátíðinni og þar er af nægu að taka.</desc>
+  <episode-num system="onscreen">6/12</episode-num>
+ </programme>
+ <programme start="20261220205500 +0000" stop="20261220210253 +0000" channel="RUV.is">
+  <title lang="is">Þið kannist við...</title>
+  <desc lang="is">Leikin íslensk stuttmynd frá 2023. Fjölskylda kemst í hann krappann á aðfangadagskvöld þegar jólaköttinn ber að garði, í leit að þeim sem fengu enga mjúka pakka. Aðalhlutverk: Ævar Þór Benediktsson, Anja Sæberg, Árni Pétur Guðjónsson, Aðalheiður Árnadóttir og Katla María Ómarsdóttir. Handrit: Guðni Líndal Benediktsson og Ævar Þór Benediktsson. Leikstjóri: Guðni Líndal Benediktsson. Myndin gæti vakið óhug hjá ungum börnum.
+http://dagskra.ruv.is/nanar/34413/</desc>
+  <category lang="is">Kvikmyndir</category>
+ </programme>
+ <programme start="20261220210500 +0000" stop="20261220215238 +0000" channel="RUV.is">
+  <title lang="is">Forboðin ást</title>
+  <sub-title lang="is">Trespasses</sub-title>
+  <desc lang="is">Breskir dramaþættir frá 2025 byggðir á samnefndri skáldsögu eftir Louise Kennedy. Cushla er kaþólskur kennari sem fellur fyrir giftum lögfræðingi af mótmælendatrú á tímum átakanna á Norður-Írlandi. Forboðið ástarsamband þeirra skapar mikla togstreitu og setur þau í hættu í klofnu samfélagi. Leikstjóri: Dawn Shadforth. Aðalhlutverk: Lola Petticrew, Tom Cullen og Gillian Anderson. Þættirnir eru ekki við hæfi barna yngri en 12 ára.</desc>
+  <episode-num system="onscreen">4/4</episode-num>
+  <rating>
+   <value>12</value>
+  </rating>
+ </programme>
+ <programme start="20261220215500 +0000" stop="20261220231037 +0000" channel="RUV.is">
+  <title lang="is">Bergmál</title>
+  <desc lang="is">Íslensk kvikmynd frá 2019 í leikstjórn Rúnars Rúnarssonar. Á meðan Íslendingar eru í óðaönn að búa sig undir hátíðarnar fellur einkennilegt andrúmsloft yfir landið og fólk finnur bæði fyrir spennu og áhyggjum. Í 59 senum dregur Bergmál fram bæði biturð og blíðu í nútímasamfélagi.
+http://dagskra.ruv.is/nanar/28230/</desc>
+  <category lang="is">Kvikmyndir</category>
+ </programme>
+ <programme start="20261220231500 +0000" stop="20261221002318 +0000" channel="RUV.is">
+  <title lang="is">Jólatónleikar í Vínarborg</title>
+  <sub-title lang="is">The Vienna Christmas Concert</sub-title>
+  <desc lang="is">Upptaka frá jólatónleikum Sinfóníuhljómsveitar Vínarborgar undir stjórn Marie Jacquot í dómkirkju heilags Stefáns árið 2023. Flutt eru verk eftir Michael Praetorius, Felix Mendelssohn Bartholdy, Albert hay Malotte, Johann Sebastian Bach og Pyotr Ilyich Tchaikovsky.</desc>
  </programme>
  <programme start="20261129190000 +0000" stop="20261129192000 +0000" channel="RUV2.is">
   <title lang="is">Fréttir (með táknmálstúlkun)</title>
   <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 http://dagskra.ruv.is/nanar/31575/</desc>
-  <episode-num system="onscreen">96/120</episode-num>
+  <episode-num system="onscreen">96/377</episode-num>
   <category lang="is">Fréttaefni</category>
  </programme>
  <programme start="20261130190000 +0000" stop="20261130192700 +0000" channel="RUV2.is">
@@ -5113,7 +5030,7 @@ http://dagskra.ruv.is/nanar/31575/</desc>
   <title lang="is">Fréttir (með táknmálstúlkun)</title>
   <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 http://dagskra.ruv.is/nanar/31575/</desc>
-  <episode-num system="onscreen">240/377</episode-num>
+  <episode-num system="onscreen">240/365</episode-num>
   <category lang="is">Fréttaefni</category>
  </programme>
  <programme start="20261202220000 +0000" stop="20261202231823 +0000" channel="RUV2.is">
@@ -5475,163 +5392,40 @@ http://dagskra.ruv.is/nanar/31575/</desc>
   <title lang="is">Fréttir (með táknmálstúlkun)</title>
   <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
 http://dagskra.ruv.is/nanar/31575/</desc>
-  <episode-num system="onscreen">101/120</episode-num>
+  <episode-num system="onscreen">101/377</episode-num>
   <category lang="is">Fréttaefni</category>
  </programme>
- <programme start="20261128093000 +0000" stop="20261128112500 +0000" channel="Stod2.is">
-  <title lang="is">Bold and the Beautiful</title>
-  <sub-title lang="is">9474/750</sub-title>
-  <desc lang="is">Forrester-fjölskyldan er leiðandi í tískuheiminum en með miklum vinsældum fylgir líka mikil ábyrgð og pressa á að standa sig. Endalaus valdabarátta og erjur utan sem innan fyrirtækisins setja stundum mark sitt starfsemina og ekki hjálpa flóknu fjölskyldutengslin til sér í lagi þegar Spencer klanið fléttast inn í daglegt líf þeirra.</desc>
-  <episode-num system="xmltv_ns">34.9473.</episode-num>
-  <episode-num system="onscreen">9474/750</episode-num>
-  <category lang="is">Drama</category>
-  <rating>
-   <value>Green</value>
-  </rating>
+ <programme start="20261220173000 +0000" stop="20261220190000 +0000" channel="RUV2.is">
+  <title lang="is">KrakkaRÚV</title>
+  <desc lang="is">http://dagskra.ruv.is/nanar/34361/</desc>
+  <episode-num system="onscreen">60/200</episode-num>
+  <category lang="is">Börn</category>
  </programme>
- <programme start="20261128112500 +0000" stop="20261128121500 +0000" channel="Stod2.is">
-  <title lang="is">The Love Triangle UK</title>
-  <sub-title lang="is">The Love Triangle UK</sub-title>
-  <desc lang="is">Raunveruleikaþættir þar sem reynt er á grunnhyggju einhleypra einstaklinga með því para þá saman byggt á tengingu í gegn um skilaboð. Óvæntur viðsnúningur hrærir svo hressilega upp í  stefnumótunum.</desc>
-  <episode-num system="xmltv_ns">1.9.</episode-num>
-  <episode-num system="onscreen">10/10</episode-num>
-  <category lang="is">Reality-TV</category>
-  <category lang="is">Romance</category>
-  <rating>
-   <value>Green</value>
-  </rating>
+ <programme start="20261220173100 +0000" stop="20261220175300 +0000" channel="RUV2.is">
+  <title lang="is">Jóladagatalið: Jól í Snædal</title>
+  <desc lang="is">Talsett, norskt jóladagatal sem segir frá Hlyni og vinum hans í Snædal og spennandi og skemmtilegum ævintýrum sem þeir lenda í.</desc>
+  <episode-num system="onscreen">20/24</episode-num>
  </programme>
- <programme start="20261128121500 +0000" stop="20261128141000 +0000" channel="Stod2.is">
-  <title lang="is">Wonder</title>
-  <desc lang="is">Dramatísk mynd frá 2017 með Juliu Roberts, Owen Wilson og Jacob Tremblay. Myndin fjallar um August Pullman, alltaf kallaður Auggie, hann þjáist af sjaldgæfum litningagalla sem hefur afmyndað andlit hans. Af þeim sökum þarf hann að glíma við fordóma og útskúfun flestra á hans aldri, m.a. í skólanum. Gæfa hans er að eiga að góða, jákvæða og samheldna fjölskyldu sem styður hann með ráðum og dáð og hvetur hann áfram. En stundum er jafnvel það ekki nóg.</desc>
-  <episode-num system="xmltv_ns">2016.0.</episode-num>
-  <episode-num system="onscreen">0/0</episode-num>
-  <category lang="is">Family</category>
-  <category lang="is">Drama</category>
-  <date>20150101</date>
-  <rating>
-   <value>Green</value>
-  </rating>
+ <programme start="20261220175300 +0000" stop="20261220181300 +0000" channel="RUV2.is">
+  <title lang="is">Stundin okkar-Tökum á loft V</title>
+  <sub-title lang="is">11. Skammdegisléttlyndi</sub-title>
+  <desc lang="is">Elsti sjónvarpsþáttur landsins snýr aftur með ný ævintýri! 
+Áróra heldur áfram að kanna heiminn og takast á við ný verkefni. Þegar Máni og fleiri vinir flytja burt tekur nýr kafli við og Áróra kynnist nýjum krökkum í sumarbúðunum. Með Loft og Sjón sér við hlið uppgötvar hún að  ný ævintýri bíða alltaf handan við hornið.
+Skammdegið er skollið á og Áróra skilur ekkert í því að það sé dagur þegar allt lítur út eins og nótt. Lofti leiðist í myrkrinu og Áróra ráðleggur því að leggja kapal – en Loft tekur það aðeins of bókstaflega!</desc>
+  <episode-num system="onscreen">11/11</episode-num>
  </programme>
- <programme start="20261128141000 +0000" stop="20261128150000 +0000" channel="Stod2.is">
-  <title lang="is">Shark Tank 16</title>
-  <sub-title lang="is">Petite Keep, Legit Kits, onewith, ToughCutie</sub-title>
-  <desc lang="is">Spennandi raunveruleikaþættir þar sem hugmyndaríkir frumkvöðlar keppa um hylli auðjöfra með alls kyns uppfinningum og hugmyndum. Auðjöfrarnir eru vægðarlausir í umsögnum sínum og reka umsækjendur hiklaust á dyr en þyki hugmyndirnar arðvænar og áhugaverðar aðstoða fjárfestarnir frumkvöðlana við að gera hugarfóstur þeirra að veruleika, gegn skilmálum að sjálfsögðu.</desc>
-  <episode-num system="xmltv_ns">15.11.</episode-num>
-  <episode-num system="onscreen">12/20</episode-num>
-  <category lang="is">Entertainment</category>
-  <category lang="is">Reality-TV</category>
-  <rating>
-   <value>Green</value>
-  </rating>
+ <programme start="20261220181300 +0000" stop="20261220181717 +0000" channel="RUV2.is">
+  <title lang="is">Undraveröld villtu dýranna</title>
+  <sub-title lang="is">Hver felldi trén?</sub-title>
+  <desc lang="is">Dýralífsþættir sem gefa okkur dásamlega innsýn inn í undraveröld villtu dýranna.</desc>
+  <episode-num system="onscreen">24/40</episode-num>
  </programme>
- <programme start="20261128150000 +0000" stop="20261128160500 +0000" channel="Stod2.is">
-  <title lang="is">Who Do You Think You Are?</title>
-  <sub-title lang="is">Chris and Xand van Tulleken</sub-title>
-  <desc lang="is">Afar áhugaverðir þættir þar sem þekktum einstaklingum er gefinn kostur á að rekja ættir sínar langt aftur og komast að ýmsu áhugaverðu um forfeður sína.</desc>
-  <episode-num system="xmltv_ns">19.4.</episode-num>
-  <episode-num system="onscreen">5/7</episode-num>
-  <category lang="is">Documentary</category>
-  <category lang="is">Biography</category>
-  <category lang="is">History</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128160500 +0000" stop="20261128175000 +0000" channel="Stod2.is">
-  <title lang="is">This Is Joan Collins</title>
-  <desc lang="is">Heimildarmynd um eina síðustu leikkonuna sem enn lifir frá gullaldarárum Hollywood - Joan Collins. Í myndinni er mikið af áður óséðu efni og við fáum dýrmæta innsýn í eina stórkostlegustu leikkonu síðustu áratuga.</desc>
-  <episode-num system="xmltv_ns">2021.0.</episode-num>
-  <episode-num system="onscreen">0/0</episode-num>
-  <category lang="is">Biography</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128175000 +0000" stop="20261128185000 +0000" channel="Stod2.is">
-  <title lang="is">The Graham Norton Show</title>
-  <sub-title lang="is">The Graham Norton Show</sub-title>
-  <desc lang="is">Spjallþáttur írska grínistans Graham Norton. Þar sem hann, á sinn skemmtilega hátt, segir brandara og spjallar við frægt fólk.</desc>
-  <episode-num system="xmltv_ns">32.2.</episode-num>
-  <episode-num system="onscreen">3/22</episode-num>
-  <category lang="is">Talk-show</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128185000 +0000" stop="20261128234500 +0000" channel="Stod2.is">
-  <title lang="is">Sneaks</title>
-  <desc lang="is">Vestri frá 2021. Útlaginn grimmi, Isaac LeMay, kemst að því að á honum hvílir bölvun sem byggist á spádómi: eitt barna hans mun myrða hann. Til að koma í veg fyrir þetta leitar hann uppi öll börnin sín, þar á meðal Cal, sem hann hefur ekki séð mjög lengi.  Með leitarflokka á hælunum, og lögreglustjóran Solomon þar á meðal, þarf LeMay að finna leið til að stöðva börnin sín og aflétta bölvuninni.</desc>
-  <episode-num system="xmltv_ns">2024.0.</episode-num>
-  <episode-num system="onscreen">0/0</episode-num>
-  <category lang="is">Comedy</category>
-  <category lang="is">Romantic Comedy</category>
-  <category lang="is">Western</category>
-  <category lang="is">Drama</category>
-  <category lang="is">Thriller</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128234500 +0000" stop="20261129002000 +0000" channel="Stod2.is">
-  <title lang="is">Alheimsdraumurinn</title>
-  <sub-title lang="is">Þáttur 2</sub-title>
-  <desc lang="is">Í Alheimsdraumnum fylgjumst við með ævintýralegu ferðalagi Audda, Steinda, Sveppa og Péturs Jóhanns. Í þessari seríu er allur heimurinn undir.</desc>
-  <episode-num system="xmltv_ns">2024.1.</episode-num>
-  <episode-num system="onscreen">2/8</episode-num>
-  <category lang="is">Entertainment</category>
-  <category lang="is">Icelandic</category>
-  <category lang="is">Reality-TV</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261129002000 +0000" stop="20261129004000 +0000" channel="Stod2.is">
-  <title lang="is">The Simpsons 37</title>
-  <sub-title lang="is">The Simpsons</sub-title>
-  <desc lang="is">Sívinsælir þættir um hina uppátækjasömu og stórskemmtilegu Simpson-fjölskyldu.</desc>
-  <episode-num system="xmltv_ns">36.11.</episode-num>
-  <episode-num system="onscreen">12/19</episode-num>
-  <category lang="is">Animation</category>
-  <category lang="is">Comedy</category>
-  <rating>
-   <value>Yellow</value>
-  </rating>
- </programme>
- <programme start="20261129004000 +0000" stop="20261129010500 +0000" channel="Stod2.is">
-  <title lang="is">American Horror Story</title>
-  <sub-title lang="is">The Return of Devil's Night</sub-title>
-  <desc lang="is">Þrettánda þáttaröð þessara dulmögnuðu þátta. Í þessari seríu fylgjumst við með Ben DeSoto sem sér um fólk í líknarmerðferð og svo þjáist hann af hræðslu við töluna 13.</desc>
-  <episode-num system="xmltv_ns">12.5.</episode-num>
-  <episode-num system="onscreen">6/13</episode-num>
-  <category lang="is">Horror</category>
-  <category lang="is">Drama</category>
-  <category lang="is">Science Fiction</category>
-  <rating>
-   <value>Red</value>
-  </rating>
- </programme>
- <programme start="20261129010500 +0000" stop="20261129013500 +0000" channel="Stod2.is">
-  <title lang="is">Laid</title>
-  <sub-title lang="is">Laid</sub-title>
-  <desc lang="is">Þegar menn sem Ruby hefur sofið hjá byrja að deyja einn af öðrum neyðist hún til þess að skoða fortíð sína í leit að svörum.</desc>
-  <episode-num system="xmltv_ns">0.3.</episode-num>
-  <episode-num system="onscreen">4/8</episode-num>
-  <category lang="is">Comedy</category>
-  <rating>
-   <value>Yellow</value>
-  </rating>
- </programme>
- <programme start="20261129013500 +0000" stop="20261129034000 +0000" channel="Stod2.is">
-  <title lang="is">Dagskrárlok</title>
-  <sub-title lang="is">Dagskrárlok á Sýn</sub-title>
-  <desc lang="is">Dagskrárlok</desc>
-  <episode-num system="xmltv_ns">0.290.</episode-num>
-  <episode-num system="onscreen">291/365</episode-num>
-  <rating>
-   <value>Green</value>
-  </rating>
+ <programme start="20261220190000 +0000" stop="20261220192000 +0000" channel="RUV2.is">
+  <title lang="is">Fréttir (með táknmálstúlkun)</title>
+  <desc lang="is">Helstu fréttir dagsins af innlendum og erlendum vettvangi. Alla daga, árið um kring.
+http://dagskra.ruv.is/nanar/31575/</desc>
+  <episode-num system="onscreen">102/377</episode-num>
+  <category lang="is">Fréttaefni</category>
  </programme>
  <programme start="20261129100000 +0000" stop="20261129120000 +0000" channel="Stod2.is">
   <title lang="is">Sprengisandur</title>
@@ -8381,221 +8175,6 @@ http://dagskra.ruv.is/nanar/31575/</desc>
   <desc lang="is">Dagskrárlok</desc>
   <episode-num system="xmltv_ns">0.301.</episode-num>
   <episode-num system="onscreen">302/365</episode-num>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128070000 +0000" stop="20261128072500 +0000" channel="Stod2Sport.is">
-  <title lang="is">David Beckham Special</title>
-  <sub-title lang="is">David Beckham Special</sub-title>
-  <desc lang="is">Heimildarþáttur um David Beckham.</desc>
-  <episode-num system="onscreen">1/5</episode-num>
-  <category lang="is">Football</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128072500 +0000" stop="20261128075000 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL Stories: Amad Diallo</title>
-  <sub-title lang="is">PL Stories: Amad Diallo</sub-title>
-  <desc lang="is">Áhugaverðar sögur um núverandi og fyrrverandi leikmenn og þjálfarar liða í ensku úrvalsdeildinni. Í þessum þætti er rætt við Amad Diallo, leikmann Man. Utd.</desc>
-  <episode-num system="xmltv_ns">2025.14.</episode-num>
-  <episode-num system="onscreen">15/52</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128075000 +0000" stop="20261128084500 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL Goats: Full Backs</title>
-  <sub-title lang="is">PL Goats: Full Backs</sub-title>
-  <desc lang="is">Premier League GOATS</desc>
-  <episode-num system="xmltv_ns">0.2.</episode-num>
-  <episode-num system="onscreen">3/12</episode-num>
-  <category lang="is">Football</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128084500 +0000" stop="20261128094000 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL Moments: The Underdogs</title>
-  <sub-title lang="is">PL Moments: The Underdogs</sub-title>
-  <desc lang="is">PL Moments skoðar hápunta bestu leikja, marka, og leikmanna undanfarna 30 ára.</desc>
-  <episode-num system="xmltv_ns">0.4.</episode-num>
-  <episode-num system="onscreen">5/10</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128094000 +0000" stop="20261128103000 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL Goats: Champions</title>
-  <sub-title lang="is">PL Goats: Champions</sub-title>
-  <desc lang="is">Premier League GOATS</desc>
-  <episode-num system="xmltv_ns">0.1.</episode-num>
-  <episode-num system="onscreen">2/12</episode-num>
-  <category lang="is">Football</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128103000 +0000" stop="20261128110000 +0000" channel="Stod2Sport.is">
-  <title lang="is">The Big Interview: Alex Scott</title>
-  <sub-title lang="is">The Big Interview: Alex Scott</sub-title>
-  <desc lang="is">Skemmtileg þáttaröð þar sem núverandi og fyrrverandi leikmenn og þjálfarar liða í úrvalsdeildinni sitja fyrir svörum. Rætt er við Alex Scott, leikmann Bournemouth.</desc>
-  <episode-num system="xmltv_ns">2025.13.</episode-num>
-  <episode-num system="onscreen">14/41</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128110000 +0000" stop="20261128125000 +0000" channel="Stod2Sport.is">
-  <title lang="is">Crystal Palace - Real Sociedad</title>
-  <sub-title lang="is">Crystal Palace - Real Sociedad</sub-title>
-  <desc lang="is">Útsending frá leik Crystal Palace og Real Sociedad í Evrópudeildinni. Frumsýnt 26. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.13.</episode-num>
-  <episode-num system="onscreen">14/42</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128125000 +0000" stop="20261128131500 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL Stories: Amad Diallo</title>
-  <sub-title lang="is">PL Stories: Amad Diallo</sub-title>
-  <desc lang="is">Áhugaverðar sögur um núverandi og fyrrverandi leikmenn og þjálfarar liða í ensku úrvalsdeildinni. Í þessum þætti er rætt við Amad Diallo, leikmann Man. Utd.</desc>
-  <episode-num system="xmltv_ns">2025.14.</episode-num>
-  <episode-num system="onscreen">15/52</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128131500 +0000" stop="20261128141000 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL The Catch-up show</title>
-  <sub-title lang="is">PL The Catch-up show</sub-title>
-  <desc lang="is">Fjallað um allt það helsta í enska boltanum þessa vikuna. Frumsýnt 26. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.13.</episode-num>
-  <episode-num system="onscreen">14/40</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Talk-show</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128141000 +0000" stop="20261128144000 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL Preview</title>
-  <sub-title lang="is">PL Preview</sub-title>
-  <desc lang="is">Hitað upp fyrir leiki helgarinnar í ensku úrvalsdeildinni. Viðtöl við leikmenn, þjálfara liðanna og spáð í spilin fyrir leikina framundan. Frumsýnt 27. nóv 2026.</desc>
-  <episode-num system="xmltv_ns">2025.11.</episode-num>
-  <episode-num system="onscreen">12/36</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128144000 +0000" stop="20261128172000 +0000" channel="Stod2Sport.is">
-  <title lang="is">Doc Zone</title>
-  <sub-title lang="is">Doc Zone</sub-title>
-  <desc lang="is">Bein útsending frá myndveri Sýnar Sports laugardaginn 28. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.11.</episode-num>
-  <episode-num system="onscreen">12/38</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Talk-show</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128172000 +0000" stop="20261128193500 +0000" channel="Stod2Sport.is">
-  <title lang="is">Ipswich - Aston Villa</title>
-  <sub-title lang="is">Ipswich - Aston Villa</sub-title>
-  <desc lang="is">Bein útsending frá leik Ipswich og Aston Villa í 12. umferð ensku úrvalsdeildinni, Premier League. Frumsýnt 28. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.115.</episode-num>
-  <episode-num system="onscreen">116/382</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128193500 +0000" stop="20261128195500 +0000" channel="Stod2Sport.is">
-  <title lang="is">Laugardagsmörkin</title>
-  <sub-title lang="is">Laugardagsmörkin</sub-title>
-  <desc lang="is">Öll helstu atvik laugardagsins 28.nóvember 2026 gerð upp.</desc>
-  <episode-num system="xmltv_ns">2025.11.</episode-num>
-  <episode-num system="onscreen">12/38</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Talk-show</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128195500 +0000" stop="20261128210000 +0000" channel="Stod2Sport.is">
-  <title lang="is">Lokasóknin</title>
-  <sub-title lang="is">Lokasóknin</sub-title>
-  <desc lang="is">Fjallað um allt það helsta úr 11. umferð NFL-deildarinnar. Frumsýnt 24. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.11.</episode-num>
-  <episode-num system="onscreen">12/24</episode-num>
-  <category lang="is">Sport</category>
-  <category lang="is">Talk-show</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128210000 +0000" stop="20261128212500 +0000" channel="Stod2Sport.is">
-  <title lang="is">The Big Interview: Alex Scott</title>
-  <sub-title lang="is">The Big Interview: Alex Scott</sub-title>
-  <desc lang="is">Skemmtileg þáttaröð þar sem núverandi og fyrrverandi leikmenn og þjálfarar liða í úrvalsdeildinni sitja fyrir svörum. Rætt er við Alex Scott, leikmann Bournemouth.</desc>
-  <episode-num system="xmltv_ns">2025.13.</episode-num>
-  <episode-num system="onscreen">14/41</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128212500 +0000" stop="20261128222000 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL The Catch-up show</title>
-  <sub-title lang="is">PL The Catch-up show</sub-title>
-  <desc lang="is">Fjallað um allt það helsta í enska boltanum þessa vikuna. Frumsýnt 26. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.13.</episode-num>
-  <episode-num system="onscreen">14/40</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Talk-show</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128222000 +0000" stop="20261128225000 +0000" channel="Stod2Sport.is">
-  <title lang="is">PL Stories: Amad Diallo</title>
-  <sub-title lang="is">PL Stories: Amad Diallo</sub-title>
-  <desc lang="is">Áhugaverðar sögur um núverandi og fyrrverandi leikmenn og þjálfarar liða í ensku úrvalsdeildinni. Í þessum þætti er rætt við Amad Diallo, leikmann Man. Utd.</desc>
-  <episode-num system="xmltv_ns">2025.14.</episode-num>
-  <episode-num system="onscreen">15/52</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128225000 +0000" stop="20261129020000 +0000" channel="Stod2Sport.is">
-  <title lang="is">Bills - Chiefs</title>
-  <sub-title lang="is">Bills - Chiefs</sub-title>
-  <desc lang="is">Útsending frá leik Buffalo Bills og Kansas City Chiefs í NFL. Frumsýnt 26. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.31.</episode-num>
-  <episode-num system="onscreen">32/61</episode-num>
-  <category lang="is">Sport</category>
   <rating>
    <value>Green</value>
   </rating>
@@ -12236,30 +11815,6 @@ http://dagskra.ruv.is/nanar/31575/</desc>
    <value>Green</value>
   </rating>
  </programme>
- <programme start="20261128144000 +0000" stop="20261128172500 +0000" channel="Stod2Sport2.is">
-  <title lang="is">Man. Utd. - Brentford</title>
-  <sub-title lang="is">Man. Utd. - Brentford</sub-title>
-  <desc lang="is">Bein útsending frá leik Man. Utd. og Brentford í 12. umferð ensku úrvalsdeildinni, Premier League. Frumsýnt 28. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.117.</episode-num>
-  <episode-num system="onscreen">118/382</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128172500 +0000" stop="20261128175500 +0000" channel="Stod2Sport2.is">
-  <title lang="is">The Goalscorers: Andrew Cole</title>
-  <sub-title lang="is">The Goalscorers: Andrew Cole</sub-title>
-  <desc lang="is">Andrew Cole</desc>
-  <episode-num system="xmltv_ns">2024.1.</episode-num>
-  <episode-num system="onscreen">2/5</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
  <programme start="20261129134500 +0000" stop="20261129163000 +0000" channel="Stod2Sport2.is">
   <title lang="is">Brighton - Newcastle</title>
   <sub-title lang="is">Brighton - Newcastle</sub-title>
@@ -12656,30 +12211,6 @@ http://dagskra.ruv.is/nanar/31575/</desc>
    <value>Green</value>
   </rating>
  </programme>
- <programme start="20261128144000 +0000" stop="20261128171500 +0000" channel="Stod2Sport3.is">
-  <title lang="is">Leeds - Coventry</title>
-  <sub-title lang="is">Leeds - Coventry</sub-title>
-  <desc lang="is">Bein útsending frá leik Leeds og Coventry í 12. umferð ensku úrvalsdeildinni, Premier League. Frumsýnt 28. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.116.</episode-num>
-  <episode-num system="onscreen">117/382</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128171500 +0000" stop="20261128174500 +0000" channel="Stod2Sport3.is">
-  <title lang="is">PL Stories: Lee Bowyer</title>
-  <sub-title lang="is">PL Stories: Lee Bowyer</sub-title>
-  <desc lang="is">Áhugaverðar sögur um núverandi og fyrrverandi leikmenn og þjálfarar liða í ensku úrvalsdeildinni. Í þættinum er farið yfir feril Lee Bowyers.</desc>
-  <episode-num system="xmltv_ns">2025.0.</episode-num>
-  <episode-num system="onscreen">1/52</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
  <programme start="20261129134500 +0000" stop="20261129163000 +0000" channel="Stod2Sport3.is">
   <title lang="is">Crystal Palace - Hull</title>
   <sub-title lang="is">Crystal Palace - Hull</sub-title>
@@ -12912,40 +12443,6 @@ http://dagskra.ruv.is/nanar/31575/</desc>
   <episode-num system="xmltv_ns">2025.13.</episode-num>
   <episode-num system="onscreen">14/18</episode-num>
   <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128222500 +0000" stop="20261128225500 +0000" channel="Stod2Sport4.is">
-  <title lang="is">Karlalandsliðið á móti kvennalandsliðinu</title>
-  <sub-title lang="is">Karlalandsliðið á móti kvennalandsliðinu</sub-title>
-  <desc lang="is">Undanúrslitin í hópakeppni Hydrate hefjast í þætti dagsins auk þess sem landsliðsþjálfararnir Arnar Gunnlaugsson og Þorsteinn Halldórsson takast á í einvígi.</desc>
-  <episode-num system="xmltv_ns">5.5.</episode-num>
-  <episode-num system="onscreen">6/8</episode-num>
-  <category lang="is">Golf</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128225500 +0000" stop="20261129060000 +0000" channel="Stod2Sport4.is">
-  <title lang="is">BMW Australian PGA Championship</title>
-  <sub-title lang="is">BMW Australian PGA Championship</sub-title>
-  <desc lang="is">Bein útsending frá fjórða degi BMW Australian PGA Championship í Sydney Ástralíu. Frumsýnt 29. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2026.2.</episode-num>
-  <episode-num system="onscreen">3/4</episode-num>
-  <category lang="is">Golf</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261129060000 +0000" stop="20261129063500 +0000" channel="Stod2Sport4.is">
-  <title lang="is">Karlalandsliðið á móti kvennalandsliðinu</title>
-  <sub-title lang="is">Karlalandsliðið á móti kvennalandsliðinu</sub-title>
-  <desc lang="is">Undanúrslitin í hópakeppni Hydrate hefjast í þætti dagsins auk þess sem landsliðsþjálfararnir Arnar Gunnlaugsson og Þorsteinn Halldórsson takast á í einvígi.</desc>
-  <episode-num system="xmltv_ns">5.5.</episode-num>
-  <episode-num system="onscreen">6/8</episode-num>
-  <category lang="is">Golf</category>
   <rating>
    <value>Green</value>
   </rating>
@@ -13638,283 +13135,6 @@ Umsjónarmenn þáttarins eru Hlynur Sigurðsson, Ólafía Þórunn Kristinsdót
   <episode-num system="onscreen">1/5</episode-num>
   <category lang="is">Football</category>
   <category lang="is">Documentary</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128070000 +0000" stop="20261128080000 +0000" channel="SynSportIsland.is">
-  <title lang="is">Bónus körfuboltakvöld kvenna</title>
-  <sub-title lang="is">Bónus körfuboltakvöld kvenna</sub-title>
-  <desc lang="is">Sérfræðingar Sýnar Sports gera upp alla leikina í 7. umferð Bónus deildar kvenna. Frumsýnt 25. nóv 2026.</desc>
-  <episode-num system="xmltv_ns">2025.7.</episode-num>
-  <episode-num system="onscreen">8/45</episode-num>
-  <category lang="is">Basketball</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128080000 +0000" stop="20261128082000 +0000" channel="SynSportIsland.is">
-  <title lang="is">Sjáiði þetta! / Skotið sem ómaði um netheima</title>
-  <sub-title lang="is">Sjáiði þetta! / Skotið sem ómaði um netheima</sub-title>
-  <desc lang="is">Heimildaþáttaröð um þekkt og eftirminnileg augnablik í íslenskri íþróttasögu. Eitt af mörgum ógleymanlegum augnablikum hjá Stjörnunni sumarið 2014 var mark Atla Jóhannssonar í Evrópuleik gegn Motherwell. Lýsing Ríkharðs Óskars Guðnasonar á markinu vakti mikla athygli. Kári Jónsson skoraði ótrúlega flautukörfu með skoti yfir allan völlinn þegar Haukar unnu Keflavík í úrslitakeppninni 2018. Myndband af körfunni fór sem eldur í sinu um netheima og innblásin lýsing Svala Björgvinssonar er ógleymanleg.</desc>
-  <episode-num system="xmltv_ns">2025.2.</episode-num>
-  <episode-num system="onscreen">3/7</episode-num>
-  <category lang="is">Documentary</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128082000 +0000" stop="20261128084000 +0000" channel="SynSportIsland.is">
-  <title lang="is">Bröndby böðullinn / Frá óvissu í sögubækurnar</title>
-  <sub-title lang="is">Bröndby böðullinn / Frá óvissu í sögubækurnar</sub-title>
-  <desc lang="is">Heimildaþáttaröð um þekkt og eftirminnileg augnablik í íslenskri íþróttasögu. Kjartani Henry Finnbogasyni grunaði ekki hvaða afleiðingar tvö mörk hans í kveðjuleik sínum með Horsens höfðu. Hann varð að óvini númer eitt í augum stuðningsmanna Brøndby sem voru í harðri baráttu um danska meistaratitilinn. Allt fram á síðustu stundu ríkti mikil óvissa með þátttöku Eyglóar Fanndal Sturludóttur á Evrópumótinu í ólympískum lyftingum 2025. Hún vann kapphlaupið við tímann og skrifaði sig í sögubækurnar.</desc>
-  <episode-num system="xmltv_ns">2025.3.</episode-num>
-  <episode-num system="onscreen">4/7</episode-num>
-  <category lang="is">Documentary</category>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128084000 +0000" stop="20261128091500 +0000" channel="SynSportIsland.is">
-  <title lang="is">Keflavík - Snæfell 24.04.08</title>
-  <sub-title lang="is">Keflavík - Snæfell 24.04.08</sub-title>
-  <desc lang="is">Í þriðja skiptið voru Keflavík og Snæfell að mætast í lokaúrslitum. Keflvíkingar höfðu lent í basli í 4-liða úrslitum gegn ÍR og lenti 2-0 undir. Eftir það var ekki aftur snúið og töpuðu Keflvíkingar ekki fleiri leikjum í úrslitakeppni þetta árið og enduðu sem Íslandsmeistarar.</desc>
-  <episode-num system="xmltv_ns">2011.6.</episode-num>
-  <episode-num system="onscreen">7/15</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128091500 +0000" stop="20261128095500 +0000" channel="SynSportIsland.is">
-  <title lang="is">KR - Grindavík  13.04.09</title>
-  <sub-title lang="is">KR - Grindavík  13.04.09</sub-title>
-  <desc lang="is">Einn merkasti leikur íslenskrar körfuboltasögu. Oddaleikur um Íslandsmeistaratitilinn 2009. KR mætti til leiks með eitt af best mannaða liðÍíslandssögunar. Dramatík fyrir fullri DHL-höll svíkur engan.</desc>
-  <episode-num system="xmltv_ns">2011.7.</episode-num>
-  <episode-num system="onscreen">8/15</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128095500 +0000" stop="20261128103000 +0000" channel="SynSportIsland.is">
-  <title lang="is">KR - Snæfell  15.04.10</title>
-  <sub-title lang="is">KR - Snæfell  15.04.10</sub-title>
-  <desc lang="is">Ingi Þór Steinþórsson KR-ingur tók við Snæfell fyrir tímabilið og mætti hann sýnum gömlu félögum í oddaleik í undanúrslitum. Stórkostleg sería sem endaði í DHL-höllinni.</desc>
-  <episode-num system="xmltv_ns">2011.8.</episode-num>
-  <episode-num system="onscreen">9/15</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128103000 +0000" stop="20261128120500 +0000" channel="SynSportIsland.is">
-  <title lang="is">Icebox 10</title>
-  <sub-title lang="is">Icebox 10</sub-title>
-  <desc lang="is">Útsending frá hnefaleikaviðburðinum Icebox 10 sem fer fram í Ólafssal á Ásvöllum. Frumsýnt 12. júní 2026.</desc>
-  <episode-num system="xmltv_ns">2025.1.</episode-num>
-  <episode-num system="onscreen">2/3</episode-num>
-  <category lang="is">Sport</category>
-  <category lang="is">Boxing</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128120500 +0000" stop="20261128121500 +0000" channel="SynSportIsland.is">
-  <title lang="is">1. keppni: Frjálsar - 60m sprettur</title>
-  <sub-title lang="is">1. keppni: Frjálsar - 60m sprettur</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.0.</episode-num>
-  <episode-num system="onscreen">1/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128121500 +0000" stop="20261128122000 +0000" channel="SynSportIsland.is">
-  <title lang="is">2. keppni: Frjálsar - Langstökk</title>
-  <sub-title lang="is">2. keppni: Frjálsar - Langstökk</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.1.</episode-num>
-  <episode-num system="onscreen">2/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128122000 +0000" stop="20261128123000 +0000" channel="SynSportIsland.is">
-  <title lang="is">3. keppni: Frjálsar - Kúluvarp</title>
-  <sub-title lang="is">3. keppni: Frjálsar - Kúluvarp</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.2.</episode-num>
-  <episode-num system="onscreen">3/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128123000 +0000" stop="20261128133000 +0000" channel="SynSportIsland.is">
-  <title lang="is">Bónus körfuboltakvöld kvenna</title>
-  <sub-title lang="is">Bónus körfuboltakvöld kvenna</sub-title>
-  <desc lang="is">Sérfræðingar Sýnar Sports gera upp alla leikina í 7. umferð Bónus deildar kvenna. Frumsýnt 25. nóv 2026.</desc>
-  <episode-num system="xmltv_ns">2025.7.</episode-num>
-  <episode-num system="onscreen">8/45</episode-num>
-  <category lang="is">Basketball</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128133000 +0000" stop="20261128133500 +0000" channel="SynSportIsland.is">
-  <title lang="is">4. keppni: Fótboltaland - Körfufótbolti</title>
-  <sub-title lang="is">4. keppni: Fótboltaland - Körfufótbolti</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.3.</episode-num>
-  <episode-num system="onscreen">4/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128133500 +0000" stop="20261128134000 +0000" channel="SynSportIsland.is">
-  <title lang="is">5. keppni: Fótboltaland - Veggur</title>
-  <sub-title lang="is">5. keppni: Fótboltaland - Veggur</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.4.</episode-num>
-  <episode-num system="onscreen">5/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128134000 +0000" stop="20261128135000 +0000" channel="SynSportIsland.is">
-  <title lang="is">6. keppni: Handbolti - Vító</title>
-  <sub-title lang="is">6. keppni: Handbolti - Vító</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.5.</episode-num>
-  <episode-num system="onscreen">6/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128135000 +0000" stop="20261128135500 +0000" channel="SynSportIsland.is">
-  <title lang="is">7. keppni: Handbolti - Hraðaupphlaup</title>
-  <sub-title lang="is">7. keppni: Handbolti - Hraðaupphlaup</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.6.</episode-num>
-  <episode-num system="onscreen">7/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128135500 +0000" stop="20261128140500 +0000" channel="SynSportIsland.is">
-  <title lang="is">8. keppni: Frjálsar - Hástökk</title>
-  <sub-title lang="is">8. keppni: Frjálsar - Hástökk</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.7.</episode-num>
-  <episode-num system="onscreen">8/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128140500 +0000" stop="20261128141500 +0000" channel="SynSportIsland.is">
-  <title lang="is">9. keppni: Körfubolti - 3ja stiga keppni</title>
-  <sub-title lang="is">9. keppni: Körfubolti - 3ja stiga keppni</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.8.</episode-num>
-  <episode-num system="onscreen">9/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128141500 +0000" stop="20261128142000 +0000" channel="SynSportIsland.is">
-  <title lang="is">10. keppni: Frjálsar - 200m hlaup</title>
-  <sub-title lang="is">10. keppni: Frjálsar - 200m hlaup</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.9.</episode-num>
-  <episode-num system="onscreen">10/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128142000 +0000" stop="20261128143500 +0000" channel="SynSportIsland.is">
-  <title lang="is">11. keppni: Körfubolti - Asni</title>
-  <sub-title lang="is">11. keppni: Körfubolti - Asni</sub-title>
-  <desc lang="is">Strákarnir í Körfuboltakvöldi Extra, Andri Már Eggertsson og Tómas Steindórsson etja kappi í ýmsum íþróttagreinum í umsjón Stefáns Árna Pálssonar. Keppnirnar reyna á líkamlegan styrk, þol og síðast en ekki síst andlega þáttinn.</desc>
-  <episode-num system="xmltv_ns">2025.10.</episode-num>
-  <episode-num system="onscreen">11/21</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128143500 +0000" stop="20261128153500 +0000" channel="SynSportIsland.is">
-  <title lang="is">Bónus körfuboltakvöld kvenna</title>
-  <sub-title lang="is">Bónus körfuboltakvöld kvenna</sub-title>
-  <desc lang="is">Sérfræðingar Sýnar Sports gera upp alla leikina í 7. umferð Bónus deildar kvenna. Frumsýnt 25. nóv 2026.</desc>
-  <episode-num system="xmltv_ns">2025.7.</episode-num>
-  <episode-num system="onscreen">8/45</episode-num>
-  <category lang="is">Basketball</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128153500 +0000" stop="20261128161500 +0000" channel="SynSportIsland.is">
-  <title lang="is">Hamingjan er hér: Ferðalagið</title>
-  <sub-title lang="is">Hamingjan er hér: Ferðalagið</sub-title>
-  <desc lang="is">Árið 1991 er ákveðið að stofna körfuknattleiksdeild í Þorlákshöfn og hafa stofnendur háleit markmið og stóra drauma. Farið verður yfir sögu félagsins frá stofnun og fram til 2020 er Covid-19 faraldurinn stöðvar íslenskar íþróttir. Einnig er liðinu fylgt eftir til Kósóvó haustið 2022 þar sem Þór hefur þátttöku í Evrópukeppni félagsliða.</desc>
-  <episode-num system="xmltv_ns">2021.0.</episode-num>
-  <episode-num system="onscreen">1/2</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128161500 +0000" stop="20261128171000 +0000" channel="SynSportIsland.is">
-  <title lang="is">Hamingjan er hér: Íslandsmeistarar</title>
-  <sub-title lang="is">Hamingjan er hér: Íslandsmeistarar</sub-title>
-  <desc lang="is">Eftir að keppnistímabilið í íslenskum körfubolta er blásið af vegna heimsfaraldurs Covid-19 á vormánuðum 2020 er Lárus Jónsson ráðinn til félagsins. Fylgst er með vegferð liðsins Íslandsmeistaratímabilið 2020-2021. Þá er fylgst með Þórsurum taka þátt í Evrópukeppni í Kósóvó haustið 2022.</desc>
-  <episode-num system="xmltv_ns">2021.1.</episode-num>
-  <episode-num system="onscreen">2/2</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128171000 +0000" stop="20261128214000 +0000" channel="SynSportIsland.is">
-  <title lang="is">Úrvalsdeildin í pílukasti</title>
-  <sub-title lang="is">Úrvalsdeildin í pílukasti</sub-title>
-  <desc lang="is">Bein útsending frá seinna undanúrslitakvöldi úrvalsdeildarinnar í pílukasti. Frumsýnt 28. nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.4.</episode-num>
-  <episode-num system="onscreen">5/7</episode-num>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128214000 +0000" stop="20261128231000 +0000" channel="SynSportIsland.is">
-  <title lang="is">Sportsíldin 2025</title>
-  <desc lang="is">Íþróttaárið 2025 gert upp í máli og myndum með sérfræðingum Sýnar Sports. Umsjón hafa Kjartan Atli og Kristjana Arnars og til þeirra koma Kjartan Henry, Helga Margrét og Hjálmar Örn.</desc>
-  <episode-num system="xmltv_ns">2024.0.</episode-num>
-  <episode-num system="onscreen">0/0</episode-num>
-  <category lang="is">Sport</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128231000 +0000" stop="20261129002000 +0000" channel="SynSportIsland.is">
-  <title lang="is">Icebox 11 - Upphitunarbardagar</title>
-  <sub-title lang="is">Icebox 11 - Upphitunarbardagar</sub-title>
-  <desc lang="is">Útsending frá upphitunarbardögum fyrir Icebox 11 sem fer fram í Ólafssal á Ásvöllum. Frumsýnt 6 nóvember 2026.</desc>
-  <episode-num system="xmltv_ns">2025.0.</episode-num>
-  <episode-num system="onscreen">1/2</episode-num>
-  <category lang="is">Sport</category>
-  <category lang="is">Boxing</category>
   <rating>
    <value>Green</value>
   </rating>
@@ -15193,49 +14413,6 @@ Umsjónarmenn þáttarins eru Hlynur Sigurðsson, Ólafía Þórunn Kristinsdót
   <episode-num system="xmltv_ns">2025.43.</episode-num>
   <episode-num system="onscreen">44/180</episode-num>
   <category lang="is">Basketball</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128114500 +0000" stop="20261128122000 +0000" channel="SynSportViaplay.is">
-  <title lang="is">Fréttaþáttur Meistaradeildarinnar - VIAPLAY</title>
-  <sub-title lang="is">Fréttaþáttur Meistaradeildarinnar - VIAPLAY</sub-title>
-  <desc lang="is">Fréttaþáttur Meistaradeildarinnar</desc>
-  <episode-num system="xmltv_ns">2025.12.</episode-num>
-  <episode-num system="onscreen">13/36</episode-num>
-  <category lang="is">Football</category>
-  <category lang="is">Sport</category>
-  <category lang="is">Talk-show</category>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128122000 +0000" stop="20261128142500 +0000" channel="SynSportViaplay.is">
-  <title lang="is">Blackburn - Charlton</title>
-  <sub-title lang="is">Blackburn - Charlton</sub-title>
-  <desc lang="is">Bein útsending frá leik Blackburn og Charlton í EFL Championship.</desc>
-  <episode-num system="xmltv_ns">2025.30.</episode-num>
-  <episode-num system="onscreen">31/38</episode-num>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128142500 +0000" stop="20261128175500 +0000" channel="SynSportViaplay.is">
-  <title lang="is">F1: Katar - Æfing 3</title>
-  <sub-title lang="is">F1: Katar - Æfing 3</sub-title>
-  <desc lang="is">Bein útsending frá þriðju æfingu Formúlu 1 kappakstursins í Katar.</desc>
-  <episode-num system="xmltv_ns">2025.111.</episode-num>
-  <episode-num system="onscreen">112/124</episode-num>
-  <rating>
-   <value>Green</value>
-  </rating>
- </programme>
- <programme start="20261128175500 +0000" stop="20261128230000 +0000" channel="SynSportViaplay.is">
-  <title lang="is">F1: Katar - Tímataka</title>
-  <sub-title lang="is">F1: Katar - Tímataka</sub-title>
-  <desc lang="is">Bein útsending frá tímatöku Formúlu 1 kappakstursins í Katar.</desc>
-  <episode-num system="xmltv_ns">2025.112.</episode-num>
-  <episode-num system="onscreen">113/124</episode-num>
   <rating>
    <value>Green</value>
   </rating>
